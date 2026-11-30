@@ -5422,5 +5422,36 @@
       }
     ],
     "categories": []
+  },
+  "https://pulsetiles.co.za/product/mosco-mirror-and-cabinet-combo/": {
+    "id": "mosco-mirror-and-cabinet-combo",
+    "source_url": "https://pulsetiles.co.za/product/mosco-mirror-and-cabinet-combo/",
+    "name": "White Mosco Mirror and Cabinet Combo",
+    "code": "Q01549",
+    "price": {
+      "current": 1199.99,
+      "regular": 1499.99,
+      "sale": 1199.99,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Basin & Mixer Combos package. Review the product image and specifications for the items included in this combo.",
+    "included_items": [],
+    "detail_parser_version": "2026-10-01-combo-includes-v3",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/09/Q01549.webp",
+    "images": [
+      "https://pulsetiles.co.za/wp-content/uploads/2026/09/Q01549.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "16 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "55 × 43 × 27 cm"
+      }
+    ],
+    "categories": []
   }
 }

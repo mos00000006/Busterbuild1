@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T11:26:53.534630+00:00",
+  "generated_at": "2026-11-30T12:25:19.853057+00:00",
   "updater_version": "2026-10-01-v1-combo-html-checkpoint",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -155,19 +155,14 @@
     "shower-combos": {
       "title": "Shower Combos",
       "group": "Bathroom Combos",
-      "count": 20,
+      "count": 14,
       "product_ids": [
         "alco-black-shower-panel-combo",
-        "classy-riva-shower-mixer-plus-shower-rail-and-outlet-combo",
-        "complete-bathroom-solution-combo",
         "complete-shower-solution-combo-2",
-        "designer-screen-combo-2",
         "grey-shower-panel-combo",
         "pure-view-shower-door-combo",
         "shower-arm-head",
         "shower-combo-3",
-        "shower-panel-with-5pc-accessory-set-combo",
-        "shower-rail-combo",
         "shower-screen-accessories-combo",
         "shower-screen-black-combo",
         "shower-screen-plus-shower-head-and-arm-combo-1000x2000x6mm",
@@ -175,14 +170,13 @@
         "shower-screen-plus-shower-head-and-arm-combo",
         "shower-screen-with-shower-head-and-arm-combo",
         "shower-square-and-rail-set-combo",
-        "square-shower-combo-4",
         "zen-shower-combo"
       ]
     },
     "toilet-combos": {
       "title": "Toilet Combos",
       "group": "Bathroom Combos",
-      "count": 12,
+      "count": 10,
       "product_ids": [
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -192,8 +186,6 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
-        "toilet-combo-3",
-        "top-flush-toilet-basin-pedestal-cleaner-combo",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo"
       ]
@@ -201,16 +193,15 @@
     "basin-mixer-combos": {
       "title": "Basin & Mixer Combos",
       "group": "Bathroom Combos",
-      "count": 8,
+      "count": 7,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
-        "basin-and-mixer-combo",
-        "buffer-basin-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
-        "polio-basin-mixer-combo"
+        "polio-basin-mixer-combo",
+        "mosco-mirror-and-cabinet-combo"
       ]
     },
     "bath-combos": {
@@ -227,7 +218,7 @@
     "all": {
       "title": "All Combo Deals",
       "group": "All",
-      "count": 140,
+      "count": 131,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -326,16 +317,11 @@
         "kilavi-grey-ceramic-200x300-combo",
         "montana-blanco-300x600-combo",
         "alco-black-shower-panel-combo",
-        "classy-riva-shower-mixer-plus-shower-rail-and-outlet-combo",
-        "complete-bathroom-solution-combo",
         "complete-shower-solution-combo-2",
-        "designer-screen-combo-2",
         "grey-shower-panel-combo",
         "pure-view-shower-door-combo",
         "shower-arm-head",
         "shower-combo-3",
-        "shower-panel-with-5pc-accessory-set-combo",
-        "shower-rail-combo",
         "shower-screen-accessories-combo",
         "shower-screen-black-combo",
         "shower-screen-plus-shower-head-and-arm-combo-1000x2000x6mm",
@@ -343,7 +329,6 @@
         "shower-screen-plus-shower-head-and-arm-combo",
         "shower-screen-with-shower-head-and-arm-combo",
         "shower-square-and-rail-set-combo",
-        "square-shower-combo-4",
         "zen-shower-combo",
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -353,18 +338,15 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
-        "toilet-combo-3",
-        "top-flush-toilet-basin-pedestal-cleaner-combo",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo",
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
-        "basin-and-mixer-combo",
-        "buffer-basin-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
+        "mosco-mirror-and-cabinet-combo",
         "6-pc-bathroom-set-square-black-and-bamboo",
         "chloe-bath-and-freestanding-mixer-combo",
         "cordelia-bath-and-freestanding-mixer-combo",
@@ -374,7 +356,7 @@
     "toilet-combo-deals": {
       "title": "Toilet Combos",
       "group": "Bathroom Combos",
-      "count": 12,
+      "count": 10,
       "product_ids": [
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -384,8 +366,6 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
-        "toilet-combo-3",
-        "top-flush-toilet-basin-pedestal-cleaner-combo",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo"
       ]
@@ -393,16 +373,15 @@
     "basin-combos": {
       "title": "Basin & Mixer Combos",
       "group": "Bathroom Combos",
-      "count": 8,
+      "count": 7,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
-        "basin-and-mixer-combo",
-        "buffer-basin-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
-        "polio-basin-mixer-combo"
+        "polio-basin-mixer-combo",
+        "mosco-mirror-and-cabinet-combo"
       ]
     },
     "porcelain-combos": {
@@ -6317,6 +6296,38 @@
         "Application: Bathroom use"
       ],
       "detail_parser_version": "2026-10-01-combo-includes-v3"
+    },
+    {
+      "source_url": "https://pulsetiles.co.za/product/mosco-mirror-and-cabinet-combo/",
+      "name": "White Mosco Mirror and Cabinet Combo",
+      "code": "Q01549",
+      "price": {
+        "current": 1199.99,
+        "regular": 1499.99,
+        "sale": 1199.99,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Basin & Mixer Combos package. Review the product image and specifications for the items included in this combo.",
+      "detail_parser_version": "2026-10-01-combo-includes-v3",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/09/Q01549.webp",
+      "images": [
+        "https://pulsetiles.co.za/wp-content/uploads/2026/09/Q01549.webp"
+      ],
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "16 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "55 × 43 × 27 cm"
+        }
+      ],
+      "id": "mosco-mirror-and-cabinet-combo",
+      "categories": [
+        "basin-mixer-combos"
+      ]
     },
     {
       "source_url": "https://pulsetiles.co.za/product/zen-shower-combo/",
