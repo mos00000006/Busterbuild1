@@ -30626,5 +30626,167 @@
       }
     ],
     "categories": []
+  },
+  "https://pulsetiles.co.za/product/frenzy-base-decor-wall-tile-300x600mm/": {
+    "id": "frenzy-base-decor-wall-tile-300x600mm",
+    "source_url": "https://pulsetiles.co.za/product/frenzy-base-decor-wall-tile-300x600mm/",
+    "name": "Frenzy Base Decor Wall Tile 300x600mm",
+    "code": "A18150",
+    "price": {
+      "current": 259.99,
+      "regular": 259.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/A18150.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "14.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "30 × 60 × 5 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "300mm x 600mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "5 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "0.90 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "300 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "9 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
+  },
+  "https://pulsetiles.co.za/product/frenzy-decor-wall-tile-300x600mm/": {
+    "id": "frenzy-decor-wall-tile-300x600mm",
+    "source_url": "https://pulsetiles.co.za/product/frenzy-decor-wall-tile-300x600mm/",
+    "name": "Frenzy Decor Wall Tile 300x600mm",
+    "code": "A18151",
+    "price": {
+      "current": 279.99,
+      "regular": 279.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/A18151.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "14.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "30 × 60 × 5 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "300mm x 600mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "5 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "0.90 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "300 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "9 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
+  },
+  "https://pulsetiles.co.za/product/allure-almond-decor-wall-tile-300x600mm/": {
+    "id": "allure-almond-decor-wall-tile-300x600mm",
+    "source_url": "https://pulsetiles.co.za/product/allure-almond-decor-wall-tile-300x600mm/",
+    "name": "Allure Almond Decor Wall Tile 300x600mm",
+    "code": "A18149",
+    "price": {
+      "current": 249.99,
+      "regular": 249.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/A18149.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "14.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "30 × 60 × 5 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "300mm x 600mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "5 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "0.90 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "300 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "9 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
   }
 }
