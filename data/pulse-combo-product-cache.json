@@ -5429,9 +5429,9 @@
     "name": "White Mosco Mirror and Cabinet Combo",
     "code": "Q01549",
     "price": {
-      "current": 1199.99,
+      "current": 1499.99,
       "regular": 1499.99,
-      "sale": 1199.99,
+      "sale": null,
       "from": false,
       "currency": "ZAR"
     },
@@ -5450,6 +5450,41 @@
       {
         "name": "Dimensions",
         "value": "55 × 43 × 27 cm"
+      }
+    ],
+    "categories": []
+  },
+  "https://pulsetiles.co.za/product/shower-combo-4/": {
+    "id": "shower-combo-4",
+    "source_url": "https://pulsetiles.co.za/product/shower-combo-4/",
+    "name": "Shower Combo",
+    "code": "Q01674",
+    "price": {
+      "current": 3999.99,
+      "regular": 3999.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Shower Combos package. Review the product image and specifications for the items included in this combo.",
+    "included_items": [
+      "One AquaVit Pure Q-RND Shower Door Clear 900x9001800mm 4mm",
+      "One Classy Riva Chrome Shower Mixer – 35mm Cartridge",
+      "One Classy Riva Chrome Basin Mixer – 35mm Cartridge",
+      "One ABS Shower Head With Shower Arm and SS Flange – Alco",
+      "One Toilet Close Couple – Alco Benito Including Mechanism & PP Toilet Seat",
+      "One Basin With Pedestal – Set White – B Grade",
+      "One Mirror Square – 27x37cm"
+    ],
+    "detail_parser_version": "2026-10-01-combo-includes-v3",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01674.webp",
+    "images": [
+      "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01674.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "110 kg"
       }
     ],
     "categories": []

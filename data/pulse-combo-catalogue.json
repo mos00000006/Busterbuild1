@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:25:19.853057+00:00",
+  "generated_at": "2026-12-01T19:58:46.385150+00:00",
   "updater_version": "2026-10-01-v1-combo-html-checkpoint",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -155,7 +155,7 @@
     "shower-combos": {
       "title": "Shower Combos",
       "group": "Bathroom Combos",
-      "count": 14,
+      "count": 15,
       "product_ids": [
         "alco-black-shower-panel-combo",
         "complete-shower-solution-combo-2",
@@ -163,6 +163,7 @@
         "pure-view-shower-door-combo",
         "shower-arm-head",
         "shower-combo-3",
+        "shower-combo-4",
         "shower-screen-accessories-combo",
         "shower-screen-black-combo",
         "shower-screen-plus-shower-head-and-arm-combo-1000x2000x6mm",
@@ -218,7 +219,7 @@
     "all": {
       "title": "All Combo Deals",
       "group": "All",
-      "count": 131,
+      "count": 132,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -322,6 +323,7 @@
         "pure-view-shower-door-combo",
         "shower-arm-head",
         "shower-combo-3",
+        "shower-combo-4",
         "shower-screen-accessories-combo",
         "shower-screen-black-combo",
         "shower-screen-plus-shower-head-and-arm-combo-1000x2000x6mm",
@@ -4738,6 +4740,43 @@
       ]
     },
     {
+      "source_url": "https://pulsetiles.co.za/product/shower-combo-4/",
+      "name": "Shower Combo",
+      "code": "Q01674",
+      "price": {
+        "current": 3999.99,
+        "regular": 3999.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Shower Combos package. Review the product image and specifications for the items included in this combo.",
+      "included_items": [
+        "One AquaVit Pure Q-RND Shower Door Clear 900x9001800mm 4mm",
+        "One Classy Riva Chrome Shower Mixer – 35mm Cartridge",
+        "One Classy Riva Chrome Basin Mixer – 35mm Cartridge",
+        "One ABS Shower Head With Shower Arm and SS Flange – Alco",
+        "One Toilet Close Couple – Alco Benito Including Mechanism & PP Toilet Seat",
+        "One Basin With Pedestal – Set White – B Grade",
+        "One Mirror Square – 27x37cm"
+      ],
+      "detail_parser_version": "2026-10-01-combo-includes-v3",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01674.webp",
+      "images": [
+        "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01674.webp"
+      ],
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "110 kg"
+        }
+      ],
+      "id": "shower-combo-4",
+      "categories": [
+        "shower-combos"
+      ]
+    },
+    {
       "source_url": "https://pulsetiles.co.za/product/shower-door-round-combo-2/",
       "name": "Shower Door Round Combo",
       "code": "Q01570",
@@ -6302,9 +6341,9 @@
       "name": "White Mosco Mirror and Cabinet Combo",
       "code": "Q01549",
       "price": {
-        "current": 1199.99,
+        "current": 1499.99,
         "regular": 1499.99,
-        "sale": 1199.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
