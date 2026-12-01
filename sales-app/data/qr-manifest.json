@@ -1,6 +1,6 @@
 {
   "base_url": "https://mos00000006.github.io/Busterbuild1/sales-app/",
-  "count": 682,
+  "count": 683,
   "products": [
     {
       "type": "tile",
@@ -4467,6 +4467,13 @@
       "name": "Shower Combo",
       "file": "qr/Q01561.png",
       "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=Q01561"
+    },
+    {
+      "type": "combo",
+      "code": "Q01674",
+      "name": "Shower Combo",
+      "file": "qr/Q01674.png",
+      "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=Q01674"
     },
     {
       "type": "combo",
