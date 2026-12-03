@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:58:46.385150+00:00",
+  "generated_at": "2026-12-03T01:08:30.415199+00:00",
   "updater_version": "2026-10-01-v1-combo-html-checkpoint",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -155,10 +155,11 @@
     "shower-combos": {
       "title": "Shower Combos",
       "group": "Bathroom Combos",
-      "count": 15,
+      "count": 16,
       "product_ids": [
         "alco-black-shower-panel-combo",
         "complete-shower-solution-combo-2",
+        "designer-screen-combo-2",
         "grey-shower-panel-combo",
         "pure-view-shower-door-combo",
         "shower-arm-head",
@@ -177,7 +178,7 @@
     "toilet-combos": {
       "title": "Toilet Combos",
       "group": "Bathroom Combos",
-      "count": 10,
+      "count": 11,
       "product_ids": [
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -187,6 +188,7 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
+        "toilet-combo-3",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo"
       ]
@@ -194,11 +196,12 @@
     "basin-mixer-combos": {
       "title": "Basin & Mixer Combos",
       "group": "Bathroom Combos",
-      "count": 7,
+      "count": 8,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
+        "basin-and-mixer-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
@@ -219,7 +222,7 @@
     "all": {
       "title": "All Combo Deals",
       "group": "All",
-      "count": 132,
+      "count": 135,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -319,6 +322,7 @@
         "montana-blanco-300x600-combo",
         "alco-black-shower-panel-combo",
         "complete-shower-solution-combo-2",
+        "designer-screen-combo-2",
         "grey-shower-panel-combo",
         "pure-view-shower-door-combo",
         "shower-arm-head",
@@ -340,11 +344,13 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
+        "toilet-combo-3",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo",
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
+        "basin-and-mixer-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
@@ -358,7 +364,7 @@
     "toilet-combo-deals": {
       "title": "Toilet Combos",
       "group": "Bathroom Combos",
-      "count": 10,
+      "count": 11,
       "product_ids": [
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -368,6 +374,7 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
+        "toilet-combo-3",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo"
       ]
@@ -375,11 +382,12 @@
     "basin-combos": {
       "title": "Basin & Mixer Combos",
       "group": "Bathroom Combos",
-      "count": 7,
+      "count": 8,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
+        "basin-and-mixer-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
@@ -969,9 +977,9 @@
       "name": "Basin and Mixer Combo",
       "code": "Q01672",
       "price": {
-        "current": 799.99,
+        "current": 999.99,
         "regular": 999.99,
-        "sale": 799.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },

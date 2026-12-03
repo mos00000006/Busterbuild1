@@ -5398,9 +5398,9 @@
     "name": "Basin and Mixer Combo",
     "code": "Q01672",
     "price": {
-      "current": 799.99,
+      "current": 999.99,
       "regular": 999.99,
-      "sale": 799.99,
+      "sale": null,
       "from": false,
       "currency": "ZAR"
     },
