@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:54:43.548875+00:00",
+  "generated_at": "2026-12-03T02:02:35.096663+00:00",
   "updater_version": "2026-10-06-v1-pulse-kitchens",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -12,9 +12,10 @@
     "kitchen-sinks": {
       "title": "Kitchen Sinks",
       "group": "sinks",
-      "count": 13,
+      "count": 14,
       "product_ids": [
         "alco-sink-stainless-steel-sit-on-single-bowl-900x450",
+        "alco-stainless-steel-sink-mixer-combo",
         "double-bowl-drop-in-stainless-steel-sink-1200x480",
         "drop-in-single-bowl-stainless-steel-sink-900x450",
         "stainless-steel-double-bowl-sink-combo",
@@ -32,7 +33,7 @@
     "kitchen-sink-taps": {
       "title": "Kitchen Sink Taps",
       "group": "taps",
-      "count": 55,
+      "count": 57,
       "product_ids": [
         "alco-pull-out-sink-mixer-spring-type-black",
         "alco-pull-out-sink-mixer-spring-type-chrome",
@@ -72,6 +73,8 @@
         "aquavit-trinity-sink-mixer-deck-type",
         "aquavit-trinity-sink-mixer-wall-type-high-rise-swivel-spout-chrome",
         "aquavit-trinity-sink-mixer-wall-type-swivel-spout-chrome",
+        "flexi-hose-sink-mixer-deck-type-black",
+        "flexi-hose-sink-mixer-deck-type-grey",
         "jazz-sink-mixer-deck-type-chrome",
         "shd-sink-mixer-black",
         "shd-sink-mixer-black-2",
@@ -107,9 +110,10 @@
   "groups": {
     "sinks": {
       "title": "Kitchen Sinks",
-      "count": 13,
+      "count": 14,
       "product_ids": [
         "alco-sink-stainless-steel-sit-on-single-bowl-900x450",
+        "alco-stainless-steel-sink-mixer-combo",
         "double-bowl-drop-in-stainless-steel-sink-1200x480",
         "drop-in-single-bowl-stainless-steel-sink-900x450",
         "stainless-steel-double-bowl-sink-combo",
@@ -126,7 +130,7 @@
     },
     "taps": {
       "title": "Kitchen Sink Taps",
-      "count": 55,
+      "count": 57,
       "product_ids": [
         "alco-pull-out-sink-mixer-spring-type-black",
         "alco-pull-out-sink-mixer-spring-type-chrome",
@@ -166,6 +170,8 @@
         "aquavit-trinity-sink-mixer-deck-type",
         "aquavit-trinity-sink-mixer-wall-type-high-rise-swivel-spout-chrome",
         "aquavit-trinity-sink-mixer-wall-type-swivel-spout-chrome",
+        "flexi-hose-sink-mixer-deck-type-black",
+        "flexi-hose-sink-mixer-deck-type-grey",
         "jazz-sink-mixer-deck-type-chrome",
         "shd-sink-mixer-black",
         "shd-sink-mixer-black-2",
@@ -603,6 +609,37 @@
       ],
       "kitchen_groups": [
         "fittings"
+      ]
+    },
+    {
+      "id": "alco-stainless-steel-sink-mixer-combo",
+      "source_url": "https://pulsetiles.co.za/product/alco-stainless-steel-sink-mixer-combo/",
+      "name": "Alco Stainless steel sink + Mixer Combo",
+      "code": "Q01354",
+      "price": {
+        "current": 2499.99,
+        "regular": 2499.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 120 × 50 × 25 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/02/Q01354-scaled.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "4.8 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "120 × 50 × 25 cm"
+        }
+      ],
+      "categories": [
+        "kitchen-sinks"
+      ],
+      "kitchen_groups": [
+        "sinks"
       ]
     },
     {
@@ -1595,6 +1632,68 @@
       ],
       "kitchen_groups": [
         "sinks"
+      ]
+    },
+    {
+      "id": "flexi-hose-sink-mixer-deck-type-black",
+      "source_url": "https://pulsetiles.co.za/product/flexi-hose-sink-mixer-deck-type-black/",
+      "name": "Flexi Hose Sink Mixer Deck Type Black",
+      "code": "B03395",
+      "price": {
+        "current": 999.99,
+        "regular": 999.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 20 × 31 × 7 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/02/B03395-1.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "1.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "20 × 31 × 7 cm"
+        }
+      ],
+      "categories": [
+        "kitchen-sink-taps"
+      ],
+      "kitchen_groups": [
+        "taps"
+      ]
+    },
+    {
+      "id": "flexi-hose-sink-mixer-deck-type-grey",
+      "source_url": "https://pulsetiles.co.za/product/flexi-hose-sink-mixer-deck-type-grey/",
+      "name": "Flexi Hose Sink Mixer Deck Type Grey",
+      "code": "B03396",
+      "price": {
+        "current": 999.99,
+        "regular": 999.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 20 × 31 × 7 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/02/B03396-1-scaled.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "1.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "20 × 31 × 7 cm"
+        }
+      ],
+      "categories": [
+        "kitchen-sink-taps"
+      ],
+      "kitchen_groups": [
+        "taps"
       ]
     },
     {
