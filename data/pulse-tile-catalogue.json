@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:23:23.864086+00:00",
+  "generated_at": "2026-12-03T00:36:45.647340+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -8,7 +8,7 @@
   "categories": {
     "ceramic-tiles": {
       "title": "Ceramic Tiles",
-      "count": 101,
+      "count": 103,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -99,6 +99,8 @@
         "sahara-grigio-ceramic-330x330mm",
         "sahara-mist-ceramic-330x330mm",
         "sahara-rust-ceramic-330x330mm",
+        "sahara-stone-ceramic-330x330mm",
+        "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
         "sisam-blue-polished-porcelain-600x600",
         "slide-azure-dark-decor-wall-tile-300x600mm",
@@ -115,7 +117,7 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 108,
+      "count": 111,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -124,6 +126,7 @@
         "albaratros-glazed-polished-porcelain-800x1600",
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
+        "apple-white-glossy-glazed-porcelain-600x1200",
         "avery-black-glazed-polished-porcelain-600x1200",
         "bixbite-beige-glazed-polished-porcelain-800x1600mm",
         "bricola-gris-glazed-polished-porcelain-600x600mm",
@@ -155,6 +158,7 @@
         "finest-terrazzo-white-porcelain-tile-600x1200mm-glazed",
         "flamingo-gris-glossy-glazed-porcelain-600x1200",
         "florentino-first-grade-polished-tile-600x600",
+        "galaxy-crema-polished-porc-600x600",
         "genesis-grey-glazed-polished-porcelain-600x1200",
         "harper-black-glazed-polished-porcelain-600x1200",
         "havana-white-glazed-polished-porcelain-600x1200",
@@ -171,6 +175,7 @@
         "manilla-clear-glazed-porcelain-matt-600x1200mm",
         "matrix-grey-glossy-glazed-porcelain-600x1200mm",
         "melbourne-polished-porcelain-600x600",
+        "mf-glossy-porcelain-tile-600x600",
         "mf-porcelain-tile-600x600mm",
         "mint-bianco-glazed-polished-porcelain-floor-tiles-600x1200-mm",
         "mozzero-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -243,10 +248,11 @@
     },
     "natural-stone-cladding": {
       "title": "Natural Stone Cladding",
-      "count": 4,
+      "count": 5,
       "product_ids": [
         "cladding-black-slate-60x150mm",
         "cladding-desert-sand-60x150mm",
+        "cladding-silver-shine-60x150mm",
         "copper-cladding-60x15mm",
         "teakwood-cladding-60x15mm"
       ]
@@ -382,7 +388,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 179,
+      "count": 183,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -445,6 +451,7 @@
         "florentino-first-grade-polished-tile-600x600",
         "foster-ash-902-woodlook-floor-tile-200x600mm",
         "foster-grey-901-woodlook-floor-tile-200x600mm",
+        "galaxy-crema-polished-porc-600x600",
         "genesis-grey-glazed-polished-porcelain-600x1200",
         "glazed-ceramic-tile-400x400",
         "glossy-ceramic-tile-400x400",
@@ -486,6 +493,7 @@
         "matrix-grey-glossy-glazed-porcelain-600x1200mm",
         "meadow-antislip-floor-tile-450x450",
         "melbourne-polished-porcelain-600x600",
+        "mf-glossy-porcelain-tile-600x600",
         "mf-porcelain-tile-600x600mm",
         "middle-black-polished-tile-600x600mm",
         "mint-bianco-glazed-polished-porcelain-floor-tiles-600x1200-mm",
@@ -534,6 +542,8 @@
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sahara-mist-ceramic-330x330mm",
         "sahara-rust-ceramic-330x330mm",
+        "sahara-stone-ceramic-330x330mm",
+        "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "siena-marfil-glossy-glazed-porcelain-600x1200mm",
@@ -567,7 +577,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 148,
+      "count": 151,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -576,6 +586,7 @@
         "allure-almond-decor-wall-tile-300x600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
+        "apple-white-glossy-glazed-porcelain-600x1200",
         "avery-black-glazed-polished-porcelain-600x1200",
         "base-wall-tile-300x600mm",
         "blue-horizon-matt-wall-tile-300x600mm",
@@ -624,6 +635,7 @@
         "frenzy-base-decor-wall-tile-300x600mm",
         "frenzy-decor-wall-tile-300x600mm",
         "fusion-geo-gloss-wall-tile-300x600mm",
+        "galaxy-crema-polished-porc-600x600",
         "genesis-grey-glazed-polished-porcelain-600x1200",
         "glacier-white-wall-tile-300x600mm",
         "glazed-ceramic-tile-400x400",
@@ -648,6 +660,7 @@
         "manilla-clear-glazed-porcelain-matt-600x1200mm",
         "matrix-grey-glossy-glazed-porcelain-600x1200mm",
         "melbourne-polished-porcelain-600x600",
+        "mf-glossy-porcelain-tile-600x600",
         "mf-porcelain-tile-600x600mm",
         "mint-bianco-glazed-polished-porcelain-floor-tiles-600x1200-mm",
         "montana-blanco-me-wall-tiles-300x600mm-2",
@@ -721,7 +734,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 195,
+      "count": 197,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -796,6 +809,7 @@
         "frenzy-base-decor-wall-tile-300x600mm",
         "frenzy-decor-wall-tile-300x600mm",
         "fusion-geo-gloss-wall-tile-300x600mm",
+        "galaxy-crema-polished-porc-600x600",
         "genesis-grey-glazed-polished-porcelain-600x1200",
         "glacier-white-wall-tile-300x600mm",
         "glazed-ceramic-tile-400x400",
@@ -829,6 +843,7 @@
         "manilla-clear-glazed-porcelain-matt-600x1200mm",
         "matrix-grey-glossy-glazed-porcelain-600x1200mm",
         "melbourne-polished-porcelain-600x600",
+        "mf-glossy-porcelain-tile-600x600",
         "mf-porcelain-tile-600x600mm",
         "middle-black-polished-tile-600x600mm",
         "mint-bianco-glazed-polished-porcelain-floor-tiles-600x1200-mm",
@@ -922,7 +937,7 @@
     },
     "all-outdoor-tiles": {
       "title": "All Outdoor Tiles",
-      "count": 54,
+      "count": 56,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -967,6 +982,8 @@
         "sahara-grigio-ceramic-330x330mm",
         "sahara-mist-ceramic-330x330mm",
         "sahara-rust-ceramic-330x330mm",
+        "sahara-stone-ceramic-330x330mm",
+        "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
         "slide-azure-dark-decor-wall-tile-300x600mm",
         "slide-grey-dark-decor-wall-tile-300x600mm",
@@ -982,7 +999,7 @@
     },
     "large-format-tiles": {
       "title": "Large Format Tiles",
-      "count": 104,
+      "count": 105,
       "product_ids": [
         "1001-glazed-polished-porcelain-glossy-600x1800mm",
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -993,6 +1010,7 @@
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "antaliya-beige-high-gloss-glazed-polished-porcelain-1200x2400mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
+        "apple-white-glossy-glazed-porcelain-600x1200",
         "arcadia-brown-high-gloss-glazed-polished-porcelain-600x1800mm",
         "athens-black-hg-high-gloss-glazed-polished-porcelain-1200x2400mm",
         "athens-blue-high-gloss-glazed-polished-porcelain-800x2400mm",
@@ -1407,7 +1425,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 327,
+      "count": 333,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -1498,6 +1516,8 @@
         "sahara-grigio-ceramic-330x330mm",
         "sahara-mist-ceramic-330x330mm",
         "sahara-rust-ceramic-330x330mm",
+        "sahara-stone-ceramic-330x330mm",
+        "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
         "sisam-blue-polished-porcelain-600x600",
         "slide-azure-dark-decor-wall-tile-300x600mm",
@@ -1517,6 +1537,7 @@
         "albaratros-glazed-polished-porcelain-800x1600",
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
+        "apple-white-glossy-glazed-porcelain-600x1200",
         "avery-black-glazed-polished-porcelain-600x1200",
         "bixbite-beige-glazed-polished-porcelain-800x1600mm",
         "bricola-gris-glazed-polished-porcelain-600x600mm",
@@ -1548,6 +1569,7 @@
         "finest-terrazzo-white-porcelain-tile-600x1200mm-glazed",
         "flamingo-gris-glossy-glazed-porcelain-600x1200",
         "florentino-first-grade-polished-tile-600x600",
+        "galaxy-crema-polished-porc-600x600",
         "genesis-grey-glazed-polished-porcelain-600x1200",
         "harper-black-glazed-polished-porcelain-600x1200",
         "havana-white-glazed-polished-porcelain-600x1200",
@@ -1564,6 +1586,7 @@
         "manilla-clear-glazed-porcelain-matt-600x1200mm",
         "matrix-grey-glossy-glazed-porcelain-600x1200mm",
         "melbourne-polished-porcelain-600x600",
+        "mf-glossy-porcelain-tile-600x600",
         "mf-porcelain-tile-600x600mm",
         "mint-bianco-glazed-polished-porcelain-floor-tiles-600x1200-mm",
         "mozzero-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -1628,6 +1651,7 @@
         "dolomiti-terraz-gris-floor-tile-600x600",
         "cladding-black-slate-60x150mm",
         "cladding-desert-sand-60x150mm",
+        "cladding-silver-shine-60x150mm",
         "copper-cladding-60x15mm",
         "teakwood-cladding-60x15mm",
         "amazon-mix-glass-mosiac-25x25x3-5mm",
@@ -1852,10 +1876,11 @@
     },
     "natural-cladding": {
       "title": "Natural Stone Cladding",
-      "count": 4,
+      "count": 5,
       "product_ids": [
         "cladding-black-slate-60x150mm",
         "cladding-desert-sand-60x150mm",
+        "cladding-silver-shine-60x150mm",
         "copper-cladding-60x15mm",
         "teakwood-cladding-60x15mm"
       ]
