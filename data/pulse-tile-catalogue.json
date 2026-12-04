@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:36:45.647340+00:00",
+  "generated_at": "2026-12-04T03:18:06.857676+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -117,7 +117,7 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 111,
+      "count": 110,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -206,7 +206,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
@@ -388,7 +387,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 183,
+      "count": 182,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -546,7 +545,6 @@
         "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "sisam-blue-polished-porcelain-600x600",
@@ -577,7 +575,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 151,
+      "count": 150,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -689,7 +687,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "slide-azure-dark-decor-wall-tile-300x600mm",
@@ -734,7 +731,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 197,
+      "count": 196,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -889,7 +886,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "sisam-blue-polished-porcelain-600x600",
@@ -999,7 +995,7 @@
     },
     "large-format-tiles": {
       "title": "Large Format Tiles",
-      "count": 105,
+      "count": 104,
       "product_ids": [
         "1001-glazed-polished-porcelain-glossy-600x1800mm",
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -1080,7 +1076,6 @@
         "rock-1003-polished-porcelain-tile-800x1600mm",
         "rocky-dune-glazed-polished-porcelain-600x1200-601",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "spider-onyx-dark-high-gloss-glazed-polished-porcelain-1200x2400mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
@@ -1131,7 +1126,7 @@
     },
     "marble-look-tiles": {
       "title": "Marble Look Tiles",
-      "count": 75,
+      "count": 74,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -1187,7 +1182,6 @@
         "rock-1003-polished-porcelain-tile-800x1600mm",
         "rocky-dune-glazed-polished-porcelain-600x1200-601",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
@@ -1425,7 +1419,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 333,
+      "count": 332,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -1617,7 +1611,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-glossy-glazed-porcelain-600x1200mm",
         "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
