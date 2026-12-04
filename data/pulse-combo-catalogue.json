@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:08:30.415199+00:00",
+  "generated_at": "2026-12-04T03:38:43.012688+00:00",
   "updater_version": "2026-10-01-v1-combo-html-checkpoint",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -196,12 +196,13 @@
     "basin-mixer-combos": {
       "title": "Basin & Mixer Combos",
       "group": "Bathroom Combos",
-      "count": 8,
+      "count": 9,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
         "basin-and-mixer-combo",
+        "buffer-basin-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
@@ -222,7 +223,7 @@
     "all": {
       "title": "All Combo Deals",
       "group": "All",
-      "count": 135,
+      "count": 136,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -351,6 +352,7 @@
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
         "basin-and-mixer-combo",
+        "buffer-basin-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
@@ -382,12 +384,13 @@
     "basin-combos": {
       "title": "Basin & Mixer Combos",
       "group": "Bathroom Combos",
-      "count": 8,
+      "count": 9,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
         "basin-and-mirror-combo-2",
         "basin-and-mixer-combo",
+        "buffer-basin-combo",
         "chrome-tivona-combo-2",
         "hazel-basin-mixer-combo",
         "polio-basin-mixer-combo",
