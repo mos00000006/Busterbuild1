@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:38:43.012688+00:00",
+  "generated_at": "2026-12-05T11:15:35.989418+00:00",
   "updater_version": "2026-10-01-v1-combo-html-checkpoint",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -13,7 +13,7 @@
     "porcelain-tile-combos": {
       "title": "Porcelain Tile Combos",
       "group": "Tile Combo Deals",
-      "count": 53,
+      "count": 52,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -21,7 +21,6 @@
         "anti-sky-porcelain-combo-glossy-600x1200mm",
         "apple-white-combo-600x1200",
         "astor-cloud-combo-600x600mm",
-        "bricola-gris-porcelain-combo-600x600mm",
         "classic-jakarta-white-matt-glazed-porcelain-combo-600x1200mm",
         "cresto-white-rustic-matt-porcelain-combo-600x1200mm",
         "dolomiti-saturio-matt-tile-combo-600x600",
@@ -158,20 +157,20 @@
       "count": 16,
       "product_ids": [
         "alco-black-shower-panel-combo",
+        "classy-riva-shower-mixer-plus-shower-rail-and-outlet-combo",
         "complete-shower-solution-combo-2",
         "designer-screen-combo-2",
         "grey-shower-panel-combo",
-        "pure-view-shower-door-combo",
         "shower-arm-head",
         "shower-combo-3",
         "shower-combo-4",
+        "shower-panel-with-5pc-accessory-set-combo",
         "shower-screen-accessories-combo",
         "shower-screen-black-combo",
+        "shower-screen-plus-free-silicone-combo",
         "shower-screen-plus-shower-head-and-arm-combo-1000x2000x6mm",
         "shower-screen-plus-shower-head-and-arm-combo-1200x1950x6mm",
         "shower-screen-plus-shower-head-and-arm-combo",
-        "shower-screen-with-shower-head-and-arm-combo",
-        "shower-square-and-rail-set-combo",
         "zen-shower-combo"
       ]
     },
@@ -223,7 +222,7 @@
     "all": {
       "title": "All Combo Deals",
       "group": "All",
-      "count": 136,
+      "count": 135,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -231,7 +230,6 @@
         "anti-sky-porcelain-combo-glossy-600x1200mm",
         "apple-white-combo-600x1200",
         "astor-cloud-combo-600x600mm",
-        "bricola-gris-porcelain-combo-600x600mm",
         "classic-jakarta-white-matt-glazed-porcelain-combo-600x1200mm",
         "cresto-white-rustic-matt-porcelain-combo-600x1200mm",
         "dolomiti-saturio-matt-tile-combo-600x600",
@@ -322,20 +320,20 @@
         "kilavi-grey-ceramic-200x300-combo",
         "montana-blanco-300x600-combo",
         "alco-black-shower-panel-combo",
+        "classy-riva-shower-mixer-plus-shower-rail-and-outlet-combo",
         "complete-shower-solution-combo-2",
         "designer-screen-combo-2",
         "grey-shower-panel-combo",
-        "pure-view-shower-door-combo",
         "shower-arm-head",
         "shower-combo-3",
         "shower-combo-4",
+        "shower-panel-with-5pc-accessory-set-combo",
         "shower-screen-accessories-combo",
         "shower-screen-black-combo",
+        "shower-screen-plus-free-silicone-combo",
         "shower-screen-plus-shower-head-and-arm-combo-1000x2000x6mm",
         "shower-screen-plus-shower-head-and-arm-combo-1200x1950x6mm",
         "shower-screen-plus-shower-head-and-arm-combo",
-        "shower-screen-with-shower-head-and-arm-combo",
-        "shower-square-and-rail-set-combo",
         "zen-shower-combo",
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -400,7 +398,7 @@
     "porcelain-combos": {
       "title": "Porcelain Tile Combos",
       "group": "Tile Combo Deals",
-      "count": 53,
+      "count": 52,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -408,7 +406,6 @@
         "anti-sky-porcelain-combo-glossy-600x1200mm",
         "apple-white-combo-600x1200",
         "astor-cloud-combo-600x600mm",
-        "bricola-gris-porcelain-combo-600x600mm",
         "classic-jakarta-white-matt-glazed-porcelain-combo-600x1200mm",
         "cresto-white-rustic-matt-porcelain-combo-600x1200mm",
         "dolomiti-saturio-matt-tile-combo-600x600",
@@ -5118,6 +5115,45 @@
         }
       ],
       "id": "shower-screen-combo-3",
+      "categories": [
+        "shower-combos"
+      ]
+    },
+    {
+      "source_url": "https://pulsetiles.co.za/product/shower-screen-plus-free-silicone-combo/",
+      "name": "Shower Screen Plus Free Silicone Combo",
+      "code": "Q01673",
+      "price": {
+        "current": 1999.99,
+        "regular": 2399.99,
+        "sale": 1999.99,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Shower Combos package. Review the product image and specifications for the items included in this combo.",
+      "included_items": [
+        "One Shower Screen – Clear Vista 1000x2000x6mm Chrome",
+        "One Classy Riva Chrome Shower Mixer – 35mm Cartridge",
+        "One Stainless Steel Shower Head 10cm With Arm 15cm – Alco Square 10cm",
+        "One Rio Towel Bar Single – Alco Chrome",
+        "Two Silicone Sealant – Acetic – Clear"
+      ],
+      "detail_parser_version": "2026-10-01-combo-includes-v3",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01673.webp",
+      "images": [
+        "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01673.webp"
+      ],
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "51 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "204 × 104 × 27 cm"
+        }
+      ],
+      "id": "shower-screen-plus-free-silicone-combo",
       "categories": [
         "shower-combos"
       ]
