@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:18:06.857676+00:00",
+  "generated_at": "2026-12-05T10:49:57.913973+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -117,7 +117,7 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 110,
+      "count": 108,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -189,7 +189,6 @@
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
         "ocean-marble-first-grade-polished-tile-600x600",
         "oceanic-black-sand-plaster-glossy-porcelain-600x600mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "onyx-green-glazed-polished-porcelain-600x1200",
         "onyx-grey-polished-porcelain-tile-800x1600mm",
         "palazzo-matt-glazed-porcelain-600x1200mm",
@@ -222,7 +221,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
         "rg50066-600x1200-matt-porcelain",
@@ -387,7 +385,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 182,
+      "count": 180,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -515,7 +513,6 @@
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
         "ocean-marble-first-grade-polished-tile-600x600",
         "oceanic-black-sand-plaster-glossy-porcelain-600x600mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "onyx-green-glazed-polished-porcelain-600x1200",
         "onyx-grey-polished-porcelain-tile-800x1600mm",
         "opal-choco-woodlook-floor-tile-200x900mm-2",
@@ -563,7 +560,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
         "rg50066-600x1200-matt-porcelain",
@@ -575,7 +571,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 150,
+      "count": 148,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -673,7 +669,6 @@
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
         "ocean-marble-first-grade-polished-tile-600x600",
         "oceanic-black-sand-plaster-glossy-porcelain-600x600mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "oscar-grey-1238-d-wall-tile-glossy-300x600mm",
         "palazzo-matt-glazed-porcelain-600x1200mm",
         "paris-high-gloss-glazed-porcelain-800x1600mm",
@@ -719,7 +714,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "urban-strip-sugar-glaze-wall-tile-300x600mm",
         "veronda-grey-matt-porcelain-600x1200-601",
@@ -731,7 +725,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 196,
+      "count": 194,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -865,7 +859,6 @@
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
         "ocean-marble-first-grade-polished-tile-600x600",
         "oceanic-black-sand-plaster-glossy-porcelain-600x600mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "onyx-green-glazed-polished-porcelain-600x1200",
         "onyx-grey-polished-porcelain-tile-800x1600mm",
         "opal-choco-woodlook-floor-tile-200x900mm-2",
@@ -921,7 +914,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "urban-strip-sugar-glaze-wall-tile-300x600mm",
         "veronda-grey-matt-porcelain-600x1200-601",
@@ -995,7 +987,7 @@
     },
     "large-format-tiles": {
       "title": "Large Format Tiles",
-      "count": 104,
+      "count": 102,
       "product_ids": [
         "1001-glazed-polished-porcelain-glossy-600x1800mm",
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -1063,7 +1055,6 @@
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
         "onyx-birch-glazed-porcelain-glossy1200x1800mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "onyx-green-glazed-polished-porcelain-600x1200",
         "onyx-grey-polished-porcelain-tile-800x1600mm",
         "palazzo-matt-glazed-porcelain-600x1200mm",
@@ -1091,7 +1082,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
         "rg50066-600x1200-matt-porcelain",
@@ -1126,7 +1116,7 @@
     },
     "marble-look-tiles": {
       "title": "Marble Look Tiles",
-      "count": 74,
+      "count": 72,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -1171,7 +1161,6 @@
         "mystic-mint-polished-glazed-porcelian-600x1200",
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "onyx-green-glazed-polished-porcelain-600x1200",
         "onyx-grey-polished-porcelain-tile-800x1600mm",
         "palazzo-matt-glazed-porcelain-600x1200mm",
@@ -1196,7 +1185,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
         "rg50066-600x1200-matt-porcelain",
@@ -1419,7 +1407,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 332,
+      "count": 330,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -1594,7 +1582,6 @@
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
         "ocean-marble-first-grade-polished-tile-600x600",
         "oceanic-black-sand-plaster-glossy-porcelain-600x600mm",
-        "onyx-crema-glossy-glazed-porcelain-600x1200",
         "onyx-green-glazed-polished-porcelain-600x1200",
         "onyx-grey-polished-porcelain-tile-800x1600mm",
         "palazzo-matt-glazed-porcelain-600x1200mm",
@@ -1627,7 +1614,6 @@
         "tuscany-blue-glossy-glazed-porcelain-600x1200mm",
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
-        "ultimo-staturio-glazed-polished-porcelain-floor-600x1200mm",
         "ultimo-staturio-rustic-glazed-matt-porcelain-floor-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
         "rg50066-600x1200-matt-porcelain",
