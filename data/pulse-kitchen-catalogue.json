@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:08:31.357135+00:00",
+  "generated_at": "2026-12-05T11:48:48.690047+00:00",
   "updater_version": "2026-10-06-v1-pulse-kitchens",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -1641,8 +1641,8 @@
       "code": "B03395",
       "price": {
         "current": 999.99,
-        "regular": 999.99,
-        "sale": null,
+        "regular": 1299.99,
+        "sale": 999.99,
         "from": false,
         "currency": "ZAR"
       },
@@ -1672,8 +1672,8 @@
       "code": "B03396",
       "price": {
         "current": 999.99,
-        "regular": 999.99,
-        "sale": null,
+        "regular": 1299.99,
+        "sale": 999.99,
         "from": false,
         "currency": "ZAR"
       },
