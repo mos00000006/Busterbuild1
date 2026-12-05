@@ -1,6 +1,6 @@
 {
   "base_url": "https://mos00000006.github.io/Busterbuild1/sales-app/",
-  "count": 683,
+  "count": 684,
   "products": [
     {
       "type": "tile",
@@ -4537,6 +4537,13 @@
       "name": "Shower Screen Combo",
       "file": "qr/Q01563.png",
       "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=Q01563"
+    },
+    {
+      "type": "combo",
+      "code": "Q01673",
+      "name": "Shower Screen Plus Free Silicone Combo",
+      "file": "qr/Q01673.png",
+      "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=Q01673"
     },
     {
       "type": "combo",
