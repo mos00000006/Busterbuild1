@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:30:05.138135+00:00",
+  "generated_at": "2026-12-07T11:40:51.323621+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -256,7 +256,7 @@
     },
     "mosaics": {
       "title": "Mosaic Tiles",
-      "count": 68,
+      "count": 67,
       "product_ids": [
         "amazon-mix-glass-mosiac-25x25x3-5mm",
         "aston-black-glass-mosaic-15x15x6mm",
@@ -264,7 +264,6 @@
         "capulet-ceramic-mosaic-295x295mm",
         "casa-bronze-mosaic-mix-bronze-tone-blend-300x300x8mm",
         "casa-silver-mosaic-mix-silver-tone-blend-300x300x8mm",
-        "checkered-porcelain-ceramic-mosaic-300x300x4mm",
         "cosmic-alu-glass-mosaic-polished-aluminium-style-25x25x3-8mm",
         "cosmic-beige-glass-mosaic-300mmx300mmx4mm",
         "cosmic-bronze-glass-mosaic-polished-bronze-style-25x25x3-8mm",
@@ -1369,7 +1368,7 @@
     },
     "tile-spacers-tools": {
       "title": "Tile Spacers & Tools",
-      "count": 32,
+      "count": 31,
       "product_ids": [
         "alco-fixation-screws",
         "alco-handle-with-cutting-wheel-for-1290mm-tile-cutter",
@@ -1390,7 +1389,6 @@
         "cutting-disk-diamond-plain-230mm",
         "cutting-disk-diamond-segmented-230mm",
         "mallet-white-921-9",
-        "measuring-tape-5m-me2705-5m",
         "black-spacers-2mm",
         "pulse-5mm-spacers-black",
         "pulse-cleaning-sponge-150x100x70",
@@ -1407,7 +1405,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 330,
+      "count": 329,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -1639,7 +1637,6 @@
         "capulet-ceramic-mosaic-295x295mm",
         "casa-bronze-mosaic-mix-bronze-tone-blend-300x300x8mm",
         "casa-silver-mosaic-mix-silver-tone-blend-300x300x8mm",
-        "checkered-porcelain-ceramic-mosaic-300x300x4mm",
         "cosmic-alu-glass-mosaic-polished-aluminium-style-25x25x3-8mm",
         "cosmic-beige-glass-mosaic-300mmx300mmx4mm",
         "cosmic-bronze-glass-mosaic-polished-bronze-style-25x25x3-8mm",
@@ -1781,7 +1778,7 @@
     },
     "mosaic-tiles": {
       "title": "Mosaic Tiles",
-      "count": 68,
+      "count": 67,
       "product_ids": [
         "amazon-mix-glass-mosiac-25x25x3-5mm",
         "aston-black-glass-mosaic-15x15x6mm",
@@ -1789,7 +1786,6 @@
         "capulet-ceramic-mosaic-295x295mm",
         "casa-bronze-mosaic-mix-bronze-tone-blend-300x300x8mm",
         "casa-silver-mosaic-mix-silver-tone-blend-300x300x8mm",
-        "checkered-porcelain-ceramic-mosaic-300x300x4mm",
         "cosmic-alu-glass-mosaic-polished-aluminium-style-25x25x3-8mm",
         "cosmic-beige-glass-mosaic-300mmx300mmx4mm",
         "cosmic-bronze-glass-mosaic-polished-bronze-style-25x25x3-8mm",
