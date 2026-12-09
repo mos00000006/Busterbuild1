@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:20:50.246840+00:00",
+  "generated_at": "2026-12-09T14:59:59.536486+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -8,9 +8,11 @@
   "categories": {
     "ceramic-tiles": {
       "title": "Ceramic Tiles",
-      "count": 103,
+      "count": 105,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
+        "allure-grey-decor-wall-tile-300x600mm",
+        "allure-mint-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
         "azuro-silver-24175-s-decor-wall-tile-300x600mm",
         "baltico-antislip-floor-tile-45x45",
@@ -568,7 +570,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 147,
+      "count": 149,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -576,6 +578,8 @@
         "adrina-gold-glazed-polished-porcelain-600x1200",
         "alcora-blanco-glazed-porcelain-600x600mm",
         "allure-almond-decor-wall-tile-300x600mm",
+        "allure-grey-decor-wall-tile-300x600mm",
+        "allure-mint-decor-wall-tile-300x600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
         "apple-white-glossy-glazed-porcelain-600x1200",
@@ -721,7 +725,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 193,
+      "count": 195,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -730,6 +734,8 @@
         "albaratros-glazed-polished-porcelain-800x1600",
         "alcora-blanco-glazed-porcelain-600x600mm",
         "allure-almond-decor-wall-tile-300x600mm",
+        "allure-grey-decor-wall-tile-300x600mm",
+        "allure-mint-decor-wall-tile-300x600mm",
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
@@ -920,9 +926,11 @@
     },
     "all-outdoor-tiles": {
       "title": "All Outdoor Tiles",
-      "count": 56,
+      "count": 58,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
+        "allure-grey-decor-wall-tile-300x600mm",
+        "allure-mint-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
         "baltico-antislip-floor-tile-45x45",
         "base-wall-tile-300x600mm",
@@ -1220,9 +1228,11 @@
     },
     "cladding-look-tiles": {
       "title": "Cladding Look Tiles",
-      "count": 20,
+      "count": 22,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
+        "allure-grey-decor-wall-tile-300x600mm",
+        "allure-mint-decor-wall-tile-300x600mm",
         "blue-horizon-matt-wall-tile-300x600mm",
         "colorado-graffito-elevation-tile-300x600mm",
         "cubic-drift-matt-wall-tile-300x600mm",
@@ -1396,9 +1406,11 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 328,
+      "count": 330,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
+        "allure-grey-decor-wall-tile-300x600mm",
+        "allure-mint-decor-wall-tile-300x600mm",
         "apex-gris-1020-l-wall-tile-glossy-300x600mm",
         "azuro-silver-24175-s-decor-wall-tile-300x600mm",
         "baltico-antislip-floor-tile-45x45",
@@ -3504,6 +3516,126 @@
       },
       "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
       "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/A18149.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "14.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "30 × 60 × 5 cm"
+        },
+        {
+          "name": "Tile Size",
+          "value": "300mm x 600mm"
+        },
+        {
+          "name": "Quantity Per Box",
+          "value": "5 Tiles Per Box"
+        },
+        {
+          "name": "Square Meters Per Box",
+          "value": "0.90 m2"
+        },
+        {
+          "name": "Tile Length",
+          "value": "300 mm"
+        },
+        {
+          "name": "Tile Width",
+          "value": "600 mm"
+        },
+        {
+          "name": "Tile Thickness",
+          "value": "9 mm"
+        },
+        {
+          "name": "Sold",
+          "value": "m2"
+        }
+      ],
+      "categories": [
+        "all-indoor-tiles",
+        "all-outdoor-tiles",
+        "all-wall-tiles",
+        "ceramic-tiles",
+        "cladding-look-tiles"
+      ]
+    },
+    {
+      "id": "allure-grey-decor-wall-tile-300x600mm",
+      "source_url": "https://pulsetiles.co.za/product/allure-grey-decor-wall-tile-300x600mm/",
+      "name": "Allure Grey Decor Wall Tile 300x600mm",
+      "code": "A18147",
+      "price": {
+        "current": 249.99,
+        "regular": 249.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18147.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "14.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "30 × 60 × 5 cm"
+        },
+        {
+          "name": "Tile Size",
+          "value": "300mm x 600mm"
+        },
+        {
+          "name": "Quantity Per Box",
+          "value": "5 Tiles Per Box"
+        },
+        {
+          "name": "Square Meters Per Box",
+          "value": "0.90 m2"
+        },
+        {
+          "name": "Tile Length",
+          "value": "300 mm"
+        },
+        {
+          "name": "Tile Width",
+          "value": "600 mm"
+        },
+        {
+          "name": "Tile Thickness",
+          "value": "9 mm"
+        },
+        {
+          "name": "Sold",
+          "value": "m2"
+        }
+      ],
+      "categories": [
+        "all-indoor-tiles",
+        "all-outdoor-tiles",
+        "all-wall-tiles",
+        "ceramic-tiles",
+        "cladding-look-tiles"
+      ]
+    },
+    {
+      "id": "allure-mint-decor-wall-tile-300x600mm",
+      "source_url": "https://pulsetiles.co.za/product/allure-mint-decor-wall-tile-300x600mm/",
+      "name": "Allure Mint Decor Wall Tile 300x600mm",
+      "code": "A18148",
+      "price": {
+        "current": 249.99,
+        "regular": 249.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18148.webp",
       "attributes": [
         {
           "name": "Weight",

@@ -30788,5 +30788,113 @@
       }
     ],
     "categories": []
+  },
+  "https://pulsetiles.co.za/product/allure-grey-decor-wall-tile-300x600mm/": {
+    "id": "allure-grey-decor-wall-tile-300x600mm",
+    "source_url": "https://pulsetiles.co.za/product/allure-grey-decor-wall-tile-300x600mm/",
+    "name": "Allure Grey Decor Wall Tile 300x600mm",
+    "code": "A18147",
+    "price": {
+      "current": 249.99,
+      "regular": 249.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18147.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "14.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "30 × 60 × 5 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "300mm x 600mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "5 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "0.90 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "300 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "9 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
+  },
+  "https://pulsetiles.co.za/product/allure-mint-decor-wall-tile-300x600mm/": {
+    "id": "allure-mint-decor-wall-tile-300x600mm",
+    "source_url": "https://pulsetiles.co.za/product/allure-mint-decor-wall-tile-300x600mm/",
+    "name": "Allure Mint Decor Wall Tile 300x600mm",
+    "code": "A18148",
+    "price": {
+      "current": 249.99,
+      "regular": 249.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18148.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "14.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "30 × 60 × 5 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "300mm x 600mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "5 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "0.90 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "300 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "9 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
   }
 }
