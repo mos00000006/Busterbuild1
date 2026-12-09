@@ -1,6 +1,6 @@
 {
   "base_url": "https://mos00000006.github.io/Busterbuild1/sales-app/",
-  "count": 684,
+  "count": 686,
   "products": [
     {
       "type": "tile",
@@ -302,6 +302,20 @@
       "name": "Allure Almond Decor Wall Tile 300x600mm",
       "file": "qr/A18149.png",
       "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=A18149"
+    },
+    {
+      "type": "tile",
+      "code": "A18147",
+      "name": "Allure Grey Decor Wall Tile 300x600mm",
+      "file": "qr/A18147.png",
+      "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=A18147"
+    },
+    {
+      "type": "tile",
+      "code": "A18148",
+      "name": "Allure Mint Decor Wall Tile 300x600mm",
+      "file": "qr/A18148.png",
+      "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=A18148"
     },
     {
       "type": "tile",
