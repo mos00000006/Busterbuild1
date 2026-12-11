@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:58:41.338547+00:00",
+  "generated_at": "2026-12-11T18:18:04.274988+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -8,7 +8,7 @@
   "categories": {
     "ceramic-tiles": {
       "title": "Ceramic Tiles",
-      "count": 105,
+      "count": 104,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -104,7 +104,6 @@
         "sahara-stone-ceramic-330x330mm",
         "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
-        "sisam-blue-polished-porcelain-600x600",
         "slide-azure-dark-decor-wall-tile-300x600mm",
         "slide-grey-dark-decor-wall-tile-300x600mm",
         "slide-grey-light-decor-wall-tile-300x600mm",
@@ -119,7 +118,7 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 107,
+      "count": 105,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -153,7 +152,6 @@
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eqen-ice-glossy-glazed-porcelain-800x1600mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "feather-me-polished-porcelain-glossy-600x600mm",
@@ -208,7 +206,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
@@ -232,7 +229,7 @@
     },
     "hardbody-tiles": {
       "title": "Hardbody Tiles",
-      "count": 8,
+      "count": 7,
       "product_ids": [
         "dolomiti-alpine-gris-floor-tile-600x600mm",
         "dolomiti-autumn-matt-600x600mm",
@@ -240,7 +237,6 @@
         "dolomiti-marengo-floor-tile-600x600",
         "dolomiti-stone-bianco-45024-matt-600x600mm",
         "dolomiti-stone-dark-45032-matt-600x600mm",
-        "dolomiti-terraz-crema-matt-600x600mm",
         "dolomiti-terraz-gris-floor-tile-600x600"
       ]
     },
@@ -385,7 +381,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 179,
+      "count": 175,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -426,7 +422,6 @@
         "dolomiti-marengo-floor-tile-600x600",
         "dolomiti-stone-bianco-45024-matt-600x600mm",
         "dolomiti-stone-dark-45032-matt-600x600mm",
-        "dolomiti-terraz-crema-matt-600x600mm",
         "dolomiti-terraz-gris-floor-tile-600x600",
         "dolomiti-pro-cosmo-matt-glazed-porcelain-600x600mm",
         "dove-stone-full-body-porcelain-matt-600x600mm",
@@ -439,7 +434,6 @@
         "emila-rust-glazed-polished-porcelain-800x1600",
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "feather-me-polished-porcelain-glossy-600x600mm",
@@ -543,9 +537,7 @@
         "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
-        "sisam-blue-polished-porcelain-600x600",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
         "statuario-gold-glossy-glazed-porcelain-600x1200mm",
@@ -570,7 +562,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 149,
+      "count": 146,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -606,7 +598,6 @@
         "dolomiti-marengo-floor-tile-600x600",
         "dolomiti-stone-bianco-45024-matt-600x600mm",
         "dolomiti-stone-dark-45032-matt-600x600mm",
-        "dolomiti-terraz-crema-matt-600x600mm",
         "dolomiti-terraz-gris-floor-tile-600x600",
         "dolomiti-pro-cosmo-matt-glazed-porcelain-600x600mm",
         "dove-stone-full-body-porcelain-matt-600x600mm",
@@ -620,7 +611,6 @@
         "element-invisible-zenus-matt-porcelain-600x1200mm",
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "feather-me-polished-porcelain-glossy-600x600mm",
@@ -684,7 +674,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "slide-azure-dark-decor-wall-tile-300x600mm",
         "slide-grey-dark-decor-wall-tile-300x600mm",
@@ -725,7 +714,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 195,
+      "count": 191,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -774,7 +763,6 @@
         "dolomiti-marengo-floor-tile-600x600",
         "dolomiti-stone-bianco-45024-matt-600x600mm",
         "dolomiti-stone-dark-45032-matt-600x600mm",
-        "dolomiti-terraz-crema-matt-600x600mm",
         "dolomiti-terraz-gris-floor-tile-600x600",
         "dolomiti-pro-cosmo-matt-glazed-porcelain-600x600mm",
         "dove-stone-full-body-porcelain-matt-600x600mm",
@@ -790,7 +778,6 @@
         "emila-rust-glazed-polished-porcelain-800x1600",
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "feather-me-polished-porcelain-glossy-600x600mm",
@@ -882,9 +869,7 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
-        "sisam-blue-polished-porcelain-600x600",
         "slide-azure-dark-decor-wall-tile-300x600mm",
         "slide-grey-dark-decor-wall-tile-300x600mm",
         "slide-grey-light-decor-wall-tile-300x600mm",
@@ -990,7 +975,7 @@
     },
     "large-format-tiles": {
       "title": "Large Format Tiles",
-      "count": 99,
+      "count": 97,
       "product_ids": [
         "1001-glazed-polished-porcelain-glossy-600x1800mm",
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -1025,7 +1010,6 @@
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eqen-ice-glossy-glazed-porcelain-800x1600mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "finest-terrazzo-gris-porcelain-tile-600x1200mm-glazed",
@@ -1069,7 +1053,6 @@
         "rock-1003-polished-porcelain-tile-800x1600mm",
         "rocky-dune-glazed-polished-porcelain-600x1200-601",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "spider-onyx-dark-high-gloss-glazed-polished-porcelain-1200x2400mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
@@ -1116,7 +1099,7 @@
     },
     "marble-look-tiles": {
       "title": "Marble Look Tiles",
-      "count": 70,
+      "count": 68,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -1138,7 +1121,6 @@
         "emila-rust-glazed-polished-porcelain-800x1600",
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "finest-terrazzo-gris-porcelain-tile-600x1200mm-glazed",
@@ -1171,7 +1153,6 @@
         "rock-1003-polished-porcelain-tile-800x1600mm",
         "rocky-dune-glazed-polished-porcelain-600x1200-601",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
         "statuario-gold-glossy-glazed-porcelain-600x1200mm",
@@ -1406,7 +1387,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 330,
+      "count": 326,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -1502,7 +1483,6 @@
         "sahara-stone-ceramic-330x330mm",
         "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
-        "sisam-blue-polished-porcelain-600x600",
         "slide-azure-dark-decor-wall-tile-300x600mm",
         "slide-grey-dark-decor-wall-tile-300x600mm",
         "slide-grey-light-decor-wall-tile-300x600mm",
@@ -1545,7 +1525,6 @@
         "eqen-ice-glossy-glazed-porcelain-600x1200mm",
         "eqen-ice-glossy-glazed-porcelain-800x1600mm",
         "eristo-ebony-gloss-porcelain-tile-600x1200mm",
-        "fantasy-griss-high-gloss-glazed-polished-porcelain-600x1200mm",
         "feather-blue-glazed-polished-porcelain-600x1200",
         "feather-brown-porcelain-tile-600x1200mm-polished",
         "feather-me-polished-porcelain-glossy-600x600mm",
@@ -1600,7 +1579,6 @@
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "siena-marfil-matt-glazed-porcelain-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
@@ -1626,7 +1604,6 @@
         "dolomiti-marengo-floor-tile-600x600",
         "dolomiti-stone-bianco-45024-matt-600x600mm",
         "dolomiti-stone-dark-45032-matt-600x600mm",
-        "dolomiti-terraz-crema-matt-600x600mm",
         "dolomiti-terraz-gris-floor-tile-600x600",
         "cladding-black-slate-60x150mm",
         "cladding-desert-sand-60x150mm",
