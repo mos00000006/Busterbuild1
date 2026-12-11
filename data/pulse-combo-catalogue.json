@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:21:30.164974+00:00",
+  "generated_at": "2026-12-11T18:44:26.005329+00:00",
   "updater_version": "2026-10-01-v1-combo-html-checkpoint",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -13,7 +13,7 @@
     "porcelain-tile-combos": {
       "title": "Porcelain Tile Combos",
       "group": "Tile Combo Deals",
-      "count": 52,
+      "count": 51,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -54,7 +54,6 @@
         "siena-marfil-glossy-porcelain-combo-600x1200mm",
         "siena-marfil-matt-porcelain-combo-600x1200mm",
         "sisam-beige-polished-porcelain-combo-600x600",
-        "sisam-blue-combo-600x600mm",
         "spirit-bianco-600x1200-matt-glazed-tile-combo",
         "staturio-gold-porcelain-combo-600x1200mm",
         "strat-crema-matt-tile-600x600mm",
@@ -154,15 +153,13 @@
     "shower-combos": {
       "title": "Shower Combos",
       "group": "Bathroom Combos",
-      "count": 16,
+      "count": 14,
       "product_ids": [
         "alco-black-shower-panel-combo",
         "classy-riva-shower-mixer-plus-shower-rail-and-outlet-combo",
         "complete-shower-solution-combo-2",
-        "designer-screen-combo-2",
         "grey-shower-panel-combo",
         "shower-arm-head",
-        "shower-combo-3",
         "shower-combo-4",
         "shower-panel-with-5pc-accessory-set-combo",
         "shower-screen-accessories-combo",
@@ -177,7 +174,7 @@
     "toilet-combos": {
       "title": "Toilet Combos",
       "group": "Bathroom Combos",
-      "count": 11,
+      "count": 10,
       "product_ids": [
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -187,7 +184,6 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
-        "toilet-combo-3",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo"
       ]
@@ -222,7 +218,7 @@
     "all": {
       "title": "All Combo Deals",
       "group": "All",
-      "count": 135,
+      "count": 131,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -263,7 +259,6 @@
         "siena-marfil-glossy-porcelain-combo-600x1200mm",
         "siena-marfil-matt-porcelain-combo-600x1200mm",
         "sisam-beige-polished-porcelain-combo-600x600",
-        "sisam-blue-combo-600x600mm",
         "spirit-bianco-600x1200-matt-glazed-tile-combo",
         "staturio-gold-porcelain-combo-600x1200mm",
         "strat-crema-matt-tile-600x600mm",
@@ -322,10 +317,8 @@
         "alco-black-shower-panel-combo",
         "classy-riva-shower-mixer-plus-shower-rail-and-outlet-combo",
         "complete-shower-solution-combo-2",
-        "designer-screen-combo-2",
         "grey-shower-panel-combo",
         "shower-arm-head",
-        "shower-combo-3",
         "shower-combo-4",
         "shower-panel-with-5pc-accessory-set-combo",
         "shower-screen-accessories-combo",
@@ -343,7 +336,6 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
-        "toilet-combo-3",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo",
         "tivona-tabby-basin-and-mixer-combo",
@@ -364,7 +356,7 @@
     "toilet-combo-deals": {
       "title": "Toilet Combos",
       "group": "Bathroom Combos",
-      "count": 11,
+      "count": 10,
       "product_ids": [
         "toilet-and-basin-with-pedestal",
         "jaunty-alco-wall-hung-toilet-combo",
@@ -374,7 +366,6 @@
         "terra-alco-wall-hung-toilet-combo",
         "terra-wall-hung-combo-2",
         "toilet-basin-pedestal-caddy",
-        "toilet-combo-3",
         "wal-hung-black-elegance-combo",
         "wall-hung-pool-black-combo"
       ]
@@ -398,7 +389,7 @@
     "porcelain-combos": {
       "title": "Porcelain Tile Combos",
       "group": "Tile Combo Deals",
-      "count": 52,
+      "count": 51,
       "product_ids": [
         "abstract-river-glazed-polished-porcelainelain-600x1200-combo",
         "active-onyx-ice-porcelain-combo-matt-600x1200mm",
@@ -439,7 +430,6 @@
         "siena-marfil-glossy-porcelain-combo-600x1200mm",
         "siena-marfil-matt-porcelain-combo-600x1200mm",
         "sisam-beige-polished-porcelain-combo-600x600",
-        "sisam-blue-combo-600x600mm",
         "spirit-bianco-600x1200-matt-glazed-tile-combo",
         "staturio-gold-porcelain-combo-600x1200mm",
         "strat-crema-matt-tile-600x600mm",
