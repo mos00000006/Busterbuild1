@@ -30896,5 +30896,113 @@
       }
     ],
     "categories": []
+  },
+  "https://pulsetiles.co.za/product/glossy-ceramic-tile-400x400-401/": {
+    "id": "glossy-ceramic-tile-400x400-401",
+    "source_url": "https://pulsetiles.co.za/product/glossy-ceramic-tile-400x400-401/",
+    "name": "Glossy Ceramic Tile 400×400",
+    "code": "A18369",
+    "price": {
+      "current": 89.99,
+      "regular": 89.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 400mm x 400mm. Quantity Per Box: 7 Tiles Per Box. Square Meters Per Box: 1.12 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18369.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "14.8 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "40 × 40 × 5 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "400mm x 400mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "7 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "1.12 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "400 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "400 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "5 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
+  },
+  "https://pulsetiles.co.za/product/mf-polished-porcelain-tile-600x600/": {
+    "id": "mf-polished-porcelain-tile-600x600",
+    "source_url": "https://pulsetiles.co.za/product/mf-polished-porcelain-tile-600x600/",
+    "name": "MF Polished Porcelain Tile 600×600",
+    "code": "A18376",
+    "price": {
+      "current": 179.99,
+      "regular": 179.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Tile Size: 600mm x 600mm. Quantity Per Box: 4 Tiles Per Box. Square Meters Per Box: 1.44 m2. Sold: m2.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18376.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "26.6 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "60 × 60 × 2.8 cm"
+      },
+      {
+        "name": "Tile Size",
+        "value": "600mm x 600mm"
+      },
+      {
+        "name": "Quantity Per Box",
+        "value": "4 Tiles Per Box"
+      },
+      {
+        "name": "Square Meters Per Box",
+        "value": "1.44 m2"
+      },
+      {
+        "name": "Tile Length",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Width",
+        "value": "600 mm"
+      },
+      {
+        "name": "Tile Thickness",
+        "value": "7 mm"
+      },
+      {
+        "name": "Sold",
+        "value": "m2"
+      }
+    ],
+    "categories": []
   }
 }
