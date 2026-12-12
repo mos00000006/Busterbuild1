@@ -1,6 +1,6 @@
 {
   "base_url": "https://mos00000006.github.io/Busterbuild1/sales-app/",
-  "count": 686,
+  "count": 688,
   "products": [
     {
       "type": "tile",
@@ -1446,6 +1446,13 @@
     },
     {
       "type": "tile",
+      "code": "A18369",
+      "name": "Glossy Ceramic Tile 400×400",
+      "file": "qr/A18369.png",
+      "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=A18369"
+    },
+    {
+      "type": "tile",
       "code": "A17848",
       "name": "Gunmetal Decor Wall Tile 300x600mm",
       "file": "qr/A17848.png",
@@ -2122,6 +2129,13 @@
       "name": "MF Glossy Porcelain Tile 600×600",
       "file": "qr/A18372.png",
       "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=A18372"
+    },
+    {
+      "type": "tile",
+      "code": "A18376",
+      "name": "MF Polished Porcelain Tile 600×600",
+      "file": "qr/A18376.png",
+      "url": "https://mos00000006.github.io/Busterbuild1/sales-app/?product=A18376"
     },
     {
       "type": "tile",
