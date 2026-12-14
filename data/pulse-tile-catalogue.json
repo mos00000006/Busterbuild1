@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:05:45.081080+00:00",
+  "generated_at": "2026-12-14T17:32:28.610225+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -8,7 +8,7 @@
   "categories": {
     "ceramic-tiles": {
       "title": "Ceramic Tiles",
-      "count": 105,
+      "count": 104,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -67,7 +67,6 @@
         "kilavi-grey-wall-tile-200x300mm-2",
         "leaf-nero-24023-s-decor-wall-tile-300x600mm",
         "lunar-drift-sugar-glaze-wall-tile-300x600mm",
-        "luster-carrara-sugar-glaze-matt-600x600mm",
         "luster-cloud-porcelain-tile-600x600mm-sugar-glazed",
         "luster-dunes-sugar-glaze-600x600",
         "luster-empredor-sugar-glaze-matt-600x600mm",
@@ -119,7 +118,7 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 106,
+      "count": 105,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -186,7 +185,6 @@
         "mystic-mint-polished-glazed-porcelian-600x1200",
         "nero-stone-full-body-porcelain-matt-600x600mm",
         "new-york-grey-glazed-glossy-porcelain-600x600mm",
-        "nexa-glossy-porcelain-600x600mm",
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
@@ -383,7 +381,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 177,
+      "count": 175,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -477,7 +475,6 @@
         "legacy-peada-glazed-glossy-porcelain-600x600mm",
         "liverpool-stone-glazed-polished-porcelain-800x1600",
         "louvers-sculptorea-dove-glazed-porcelain-matt-600x1200mm",
-        "luster-carrara-sugar-glaze-matt-600x600mm",
         "luster-cloud-porcelain-tile-600x600mm-sugar-glazed",
         "luster-dunes-sugar-glaze-600x600",
         "luster-empredor-sugar-glaze-matt-600x600mm",
@@ -505,7 +502,6 @@
         "mystic-mint-polished-glazed-porcelian-600x1200",
         "nero-stone-full-body-porcelain-matt-600x600mm",
         "new-york-grey-glazed-glossy-porcelain-600x600mm",
-        "nexa-glossy-porcelain-600x600mm",
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
         "nodic-pine-918-woodlook-floor-tile-200x600mm",
@@ -566,7 +562,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 148,
+      "count": 147,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -661,7 +657,6 @@
         "mozzero-grey-high-gloss-gloss-glazed-polished-porcelain-600x1200mm",
         "nero-stone-full-body-porcelain-matt-600x600mm",
         "new-york-grey-glazed-glossy-porcelain-600x600mm",
-        "nexa-glossy-porcelain-600x600mm",
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
@@ -720,7 +715,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 193,
+      "count": 191,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -819,7 +814,6 @@
         "liverpool-stone-glazed-polished-porcelain-800x1600",
         "louvers-sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "lunar-drift-sugar-glaze-wall-tile-300x600mm",
-        "luster-carrara-sugar-glaze-matt-600x600mm",
         "luster-cloud-porcelain-tile-600x600mm-sugar-glazed",
         "luster-dunes-sugar-glaze-600x600",
         "luster-empredor-sugar-glaze-matt-600x600mm",
@@ -850,7 +844,6 @@
         "mystic-mint-polished-glazed-porcelian-600x1200",
         "nero-stone-full-body-porcelain-matt-600x600mm",
         "new-york-grey-glazed-glossy-porcelain-600x600mm",
-        "nexa-glossy-porcelain-600x600mm",
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
         "nodic-pine-918-woodlook-floor-tile-200x600mm",
@@ -1395,7 +1388,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 328,
+      "count": 326,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -1454,7 +1447,6 @@
         "kilavi-grey-wall-tile-200x300mm-2",
         "leaf-nero-24023-s-decor-wall-tile-300x600mm",
         "lunar-drift-sugar-glaze-wall-tile-300x600mm",
-        "luster-carrara-sugar-glaze-matt-600x600mm",
         "luster-cloud-porcelain-tile-600x600mm-sugar-glazed",
         "luster-dunes-sugar-glaze-600x600",
         "luster-empredor-sugar-glaze-matt-600x600mm",
@@ -1567,7 +1559,6 @@
         "mystic-mint-polished-glazed-porcelian-600x1200",
         "nero-stone-full-body-porcelain-matt-600x600mm",
         "new-york-grey-glazed-glossy-porcelain-600x600mm",
-        "nexa-glossy-porcelain-600x600mm",
         "nexus-glossy-glazed-porcelain-600x1200mm",
         "nexus-matt-glazed-porcelain-600x1200mm",
         "obisdian-tide-hammer-full-body-matt-porcelain-600x600mm",
