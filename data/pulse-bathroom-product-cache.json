@@ -19010,5 +19010,1054 @@
     ],
     "categories": [],
     "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/mosco-mirror-and-cabinet-combo/": {
+    "id": "mosco-mirror-and-cabinet-combo",
+    "source_url": "https://pulsetiles.co.za/product/mosco-mirror-and-cabinet-combo/",
+    "name": "White Mosco Mirror and Cabinet Combo",
+    "code": "Q01549",
+    "price": {
+      "current": 1499.99,
+      "regular": 1499.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 55 × 43 × 27 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/09/Q01549.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "16 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "55 × 43 × 27 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-combo-4/": {
+    "id": "shower-combo-4",
+    "source_url": "https://pulsetiles.co.za/product/shower-combo-4/",
+    "name": "Shower Combo",
+    "code": "Q01674",
+    "price": {
+      "current": 3999.99,
+      "regular": 3999.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Shower Combo. See available product specifications.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01674.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "110 kg"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-screen-plus-free-silicone-combo/": {
+    "id": "shower-screen-plus-free-silicone-combo",
+    "source_url": "https://pulsetiles.co.za/product/shower-screen-plus-free-silicone-combo/",
+    "name": "Shower Screen Plus Free Silicone Combo",
+    "code": "Q01673",
+    "price": {
+      "current": 1999.99,
+      "regular": 2399.99,
+      "sale": 1999.99,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 204 × 104 × 27 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/Q01673.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "51 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "204 × 104 × 27 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/aquavit-bath-mixer-lenoro-brushed-gold-35mm/": {
+    "id": "aquavit-bath-mixer-lenoro-brushed-gold-35mm",
+    "source_url": "https://pulsetiles.co.za/product/aquavit-bath-mixer-lenoro-brushed-gold-35mm/",
+    "name": "Aquavit Bath Mixer Lenoro Brushed Gold 35mm",
+    "code": "B04525",
+    "price": {
+      "current": 3999.99,
+      "regular": 3999.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 9 × 8 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04525.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 9 × 8 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/geberit-elbow-connector-kombifix-wall-hung-80mm/": {
+    "id": "geberit-elbow-connector-kombifix-wall-hung-80mm",
+    "source_url": "https://pulsetiles.co.za/product/geberit-elbow-connector-kombifix-wall-hung-80mm/",
+    "name": "Geberit Elbow Connector Kombifix Wall-Hung 80mm",
+    "code": "B01439",
+    "price": {
+      "current": 3499.99,
+      "regular": 3499.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 20 × 4 × 18 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B01439.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.8 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "20 × 4 × 18 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/freestanding-mirror-black-770x1770mm/": {
+    "id": "freestanding-mirror-black-770x1770mm",
+    "source_url": "https://pulsetiles.co.za/product/freestanding-mirror-black-770x1770mm/",
+    "name": "Freestanding Mirror Black 770x1770mm",
+    "code": "B04721",
+    "price": {
+      "current": 1199.99,
+      "regular": 1199.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 33 × 3 × 71 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04721.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "11.8 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "33 × 3 × 71 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/freestanding-mirror-gold-770x1770mm/": {
+    "id": "freestanding-mirror-gold-770x1770mm",
+    "source_url": "https://pulsetiles.co.za/product/freestanding-mirror-gold-770x1770mm/",
+    "name": "Freestanding Mirror Gold 770x1770mm",
+    "code": "B04720",
+    "price": {
+      "current": 1199.99,
+      "regular": 1199.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 33 × 3 × 71 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04720.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "11.8 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "33 × 3 × 71 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/mirror-270x370mm/": {
+    "id": "mirror-270x370mm",
+    "source_url": "https://pulsetiles.co.za/product/mirror-270x370mm/",
+    "name": "Mirror 270x370mm",
+    "code": "B04729",
+    "price": {
+      "current": 79.99,
+      "regular": 79.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 15 × 1 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/10/B04729.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1.6 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "15 × 1 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-black-and-chrome/": {
+    "id": "6-piece-bathroom-set-black-and-chrome",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-black-and-chrome/",
+    "name": "6 Piece Bathroom Set Black and Chrome",
+    "code": "I00824",
+    "price": {
+      "current": 349.99,
+      "regular": 349.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00824.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-blue-and-chrome/": {
+    "id": "6-piece-bathroom-set-blue-and-chrome",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-blue-and-chrome/",
+    "name": "6 Piece Bathroom Set Blue and Chrome",
+    "code": "I00829",
+    "price": {
+      "current": 349.99,
+      "regular": 349.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00829.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-dark-green-and-chrome/": {
+    "id": "6-piece-bathroom-set-dark-green-and-chrome",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-dark-green-and-chrome/",
+    "name": "6 Piece Bathroom Set Dark Green and Chrome",
+    "code": "I00828",
+    "price": {
+      "current": 349.99,
+      "regular": 349.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00828.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-grey-and-chrome/": {
+    "id": "6-piece-bathroom-set-grey-and-chrome",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-grey-and-chrome/",
+    "name": "6 Piece Bathroom Set Grey and Chrome",
+    "code": "I00825",
+    "price": {
+      "current": 349.99,
+      "regular": 349.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00825.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-square-blue-and-bamboo/": {
+    "id": "6-piece-bathroom-set-square-blue-and-bamboo",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-square-blue-and-bamboo/",
+    "name": "6 Piece Bathroom Set Square Blue and Bamboo",
+    "code": "I00836",
+    "price": {
+      "current": 399.99,
+      "regular": 399.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00836.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-light-green-and-chrome/": {
+    "id": "6-piece-bathroom-set-light-green-and-chrome",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-light-green-and-chrome/",
+    "name": "6 Piece Bathroom Set Light Green and Chrome",
+    "code": "I00830",
+    "price": {
+      "current": 349.99,
+      "regular": 349.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00830.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-round-beige-and-bamboo/": {
+    "id": "6-piece-bathroom-set-round-beige-and-bamboo",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-round-beige-and-bamboo/",
+    "name": "6 Piece Bathroom Set Round Beige and Bamboo",
+    "code": "I00840",
+    "price": {
+      "current": 369.99,
+      "regular": 369.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00840.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-round-dark-green-and-bamboo/": {
+    "id": "6-piece-bathroom-set-round-dark-green-and-bamboo",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-round-dark-green-and-bamboo/",
+    "name": "6 Piece Bathroom Set Round Dark Green and Bamboo",
+    "code": "I00842",
+    "price": {
+      "current": 369.99,
+      "regular": 369.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 20 × 20 × 27 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/10/I00842-SET.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "20 × 20 × 27 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-chenille-mat-blue/": {
+    "id": "bathroom-chenille-mat-blue",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-chenille-mat-blue/",
+    "name": "Bathroom Chenille Mat Blue",
+    "code": "I00857",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00857.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-chenille-mat-light-green/": {
+    "id": "bathroom-chenille-mat-light-green",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-chenille-mat-light-green/",
+    "name": "Bathroom Chenille Mat Light Green",
+    "code": "I00858",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00858.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/6-piece-bathroom-set-white-and-chrome/": {
+    "id": "6-piece-bathroom-set-white-and-chrome",
+    "source_url": "https://pulsetiles.co.za/product/6-piece-bathroom-set-white-and-chrome/",
+    "name": "6 Piece Bathroom Set White and Chrome",
+    "code": "I00827",
+    "price": {
+      "current": 349.99,
+      "regular": 349.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 8 × 11 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00827.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 8 × 11 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-mat-360x660mm/": {
+    "id": "bathroom-mat-360x660mm",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-mat-360x660mm/",
+    "name": "Bathroom Mat 360x660mm",
+    "code": "I00918",
+    "price": {
+      "current": 69.99,
+      "regular": 69.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 35 × 2 × 50 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/10/I00918.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "35 × 2 × 50 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-mat-640x330mm/": {
+    "id": "bathroom-mat-640x330mm",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-mat-640x330mm/",
+    "name": "Bathroom Mat 640x330mm",
+    "code": "I00920",
+    "price": {
+      "current": 49.99,
+      "regular": 49.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 13 × 1 × 26 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00920.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "13 × 1 × 26 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-mat-680x380mm/": {
+    "id": "bathroom-mat-680x380mm",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-mat-680x380mm/",
+    "name": "Bathroom Mat 680x380mm",
+    "code": "I00917",
+    "price": {
+      "current": 89.99,
+      "regular": 89.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 14 × 1 × 25 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00917.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "14 × 1 × 25 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/chenille-bathroom-mat-beige/": {
+    "id": "chenille-bathroom-mat-beige",
+    "source_url": "https://pulsetiles.co.za/product/chenille-bathroom-mat-beige/",
+    "name": "Chenille Bathroom Mat Beige",
+    "code": "I00854",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00854.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-mat-680x370mm/": {
+    "id": "bathroom-mat-680x370mm",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-mat-680x370mm/",
+    "name": "Bathroom Mat 680x370mm",
+    "code": "I00919",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 14.5 × 1 × 26 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00919.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "14.5 × 1 × 26 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/chenille-bathroom-mat-black/": {
+    "id": "chenille-bathroom-mat-black",
+    "source_url": "https://pulsetiles.co.za/product/chenille-bathroom-mat-black/",
+    "name": "Chenille Bathroom Mat Black",
+    "code": "I00852",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00852.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/chenille-bathroom-mat-dark-green/": {
+    "id": "chenille-bathroom-mat-dark-green",
+    "source_url": "https://pulsetiles.co.za/product/chenille-bathroom-mat-dark-green/",
+    "name": "Chenille Bathroom Mat Dark Green",
+    "code": "I00856",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00856.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/chenille-bathroom-mat-grey/": {
+    "id": "chenille-bathroom-mat-grey",
+    "source_url": "https://pulsetiles.co.za/product/chenille-bathroom-mat-grey/",
+    "name": "Chenille Bathroom Mat Grey",
+    "code": "I00853",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00853.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/chenille-bathroom-mat-white/": {
+    "id": "chenille-bathroom-mat-white",
+    "source_url": "https://pulsetiles.co.za/product/chenille-bathroom-mat-white/",
+    "name": "Chenille Bathroom Mat White",
+    "code": "I00855",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 5.5 × 2 × 15.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00855.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "5.5 × 2 × 15.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-patterned-black-1800x1800mm/": {
+    "id": "shower-curtain-patterned-black-1800x1800mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-black-1800x1800mm/",
+    "name": "Shower Curtain Patterned Black 1800x1800mm",
+    "code": "I00866",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 9 × 1 × 12 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00866.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9 × 1 × 12 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-patterned-dark-green-1800x1800mm/": {
+    "id": "shower-curtain-patterned-dark-green-1800x1800mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-dark-green-1800x1800mm/",
+    "name": "Shower Curtain Patterned Dark Green 1800x1800mm",
+    "code": "I00870",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 9 × 1 × 12 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00870.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9 × 1 × 12 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-patterned-blue-1800x1800mm-1801/": {
+    "id": "shower-curtain-patterned-blue-1800x1800mm-1801",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-blue-1800x1800mm-1801/",
+    "name": "Shower Curtain Patterned Blue 1800x1800mm",
+    "code": "I00871",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 9 × 1 × 12 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00871.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9 × 1 × 12 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-patterned-grey-1800x1800mm/": {
+    "id": "shower-curtain-patterned-grey-1800x1800mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-grey-1800x1800mm/",
+    "name": "Shower Curtain Patterned Grey 1800x1800mm",
+    "code": "I00867",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 9 × 1 × 12 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00867.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9 × 1 × 12 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-rail-extendable-1400-2600mm/": {
+    "id": "shower-curtain-rail-extendable-1400-2600mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-rail-extendable-1400-2600mm/",
+    "name": "Shower Curtain Rail Extendable 1400-2600mm",
+    "code": "I00652",
+    "price": {
+      "current": 99.99,
+      "regular": 99.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 1 × 1 × 56.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00652.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "1 × 1 × 56.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-patterned-light-green-1800x1800mm-1801/": {
+    "id": "shower-curtain-patterned-light-green-1800x1800mm-1801",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-light-green-1800x1800mm-1801/",
+    "name": "Shower Curtain Patterned Light Green 1800x1800mm",
+    "code": "I00872",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 9 × 1 × 12 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00872.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9 × 1 × 12 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-plain-black-1800x1800mm/": {
+    "id": "shower-curtain-plain-black-1800x1800mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-plain-black-1800x1800mm/",
+    "name": "Shower Curtain Plain Black 1800x1800mm",
+    "code": "I00859",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 12 × 1 × 9 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/10/I00859.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "12 × 1 × 9 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-rail-800x800x800mm/": {
+    "id": "shower-curtain-rail-800x800x800mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-rail-800x800x800mm/",
+    "name": "Shower Curtain Rail 800x800x800mm",
+    "code": "I00653",
+    "price": {
+      "current": 159.99,
+      "regular": 159.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 1 × 1 × 56.5 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00653.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "1 × 1 × 56.5 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/wudhu-stool-stainless-steel-chrome/": {
+    "id": "wudhu-stool-stainless-steel-chrome",
+    "source_url": "https://pulsetiles.co.za/product/wudhu-stool-stainless-steel-chrome/",
+    "name": "Wudhu Stool Stainless Steel – Chrome",
+    "code": "B04224",
+    "price": {
+      "current": 1999.99,
+      "regular": 1999.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 45 × 35 × 35 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/B04224.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "7 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "45 × 35 × 35 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/aquavit-concealed-shower-mixer-lenoro-with-diverter-brushed-gold/": {
+    "id": "aquavit-concealed-shower-mixer-lenoro-with-diverter-brushed-gold",
+    "source_url": "https://pulsetiles.co.za/product/aquavit-concealed-shower-mixer-lenoro-with-diverter-brushed-gold/",
+    "name": "Aquavit Concealed Shower Mixer Lenoro with Diverter Brushed Gold",
+    "code": "B04537",
+    "price": {
+      "current": 4199.99,
+      "regular": 4199.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 8 × 4 × 8 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04537.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "1.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "8 × 4 × 8 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/bathroom-mat-680x380mm-681/": {
+    "id": "bathroom-mat-680x380mm-681",
+    "source_url": "https://pulsetiles.co.za/product/bathroom-mat-680x380mm-681/",
+    "name": "Bathroom Mat 680x380mm",
+    "code": "I00916",
+    "price": {
+      "current": 69.99,
+      "regular": 69.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 14.5 × 1 × 25 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00916-1.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "14.5 × 1 × 25 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
   }
 }
