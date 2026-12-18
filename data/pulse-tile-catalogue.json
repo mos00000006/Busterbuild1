@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:34:21.928316+00:00",
+  "generated_at": "2026-12-18T08:23:31.245577+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -86,10 +86,10 @@
         "morocco-grigio-matt-600x600mm",
         "morocco-gris-matt-600x600mm",
         "morocco-verde-matt-600x600mm",
+        "morse-grey-decor-wall-tile-300x600mm",
         "nodic-pine-918-woodlook-floor-tile-200x600mm",
         "opal-choco-woodlook-floor-tile-200x900mm-2",
         "oscar-grey-1238-d-wall-tile-glossy-300x600mm",
-        "otis-silver-24170-decor-tile-300x600mm-2",
         "pebble-drift-full-body-porcelain-tile-600x600mm",
         "quro-beige-woodlook-floor-tile-200x900mm",
         "reo-bianco-24044-s-decor-wall-tile-300x600mm",
@@ -205,6 +205,7 @@
         "rosata-polished-porcelain-600x600",
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
@@ -222,15 +223,15 @@
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "volga-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "yega-glossy-glazed-porcelain-800x1600mm"
       ]
     },
     "hardbody-tiles": {
       "title": "Hardbody Tiles",
-      "count": 7,
+      "count": 8,
       "product_ids": [
+        "dolomiti-alpine-crema-dark-matt-600x600mm",
         "dolomiti-alpine-gris-floor-tile-600x600mm",
         "dolomiti-autumn-matt-600x600mm",
         "dolomiti-cement-60038-dark-matt-600x600mm",
@@ -326,7 +327,7 @@
     },
     "decor-tiles": {
       "title": "Decor Tiles",
-      "count": 39,
+      "count": 38,
       "product_ids": [
         "aqua-leaves-decor-tile-300x600mm",
         "aqua-white-leaves-decor-tile-300x600mm",
@@ -358,7 +359,6 @@
         "mosaico-silver-24172-s-decor-wall-tile-300x600mm",
         "net-white-decor-tile-300x600mm",
         "net-white-decor-tile-300x600mm-2",
-        "otis-silver-24170-decor-tile-300x600mm-2",
         "rangolii-white-decor-tile-300x600mm",
         "reo-bianco-24044-s-decor-wall-tile-300x600mm",
         "reo-nero-24043-s-decor-wall-tile-300x600mm",
@@ -381,7 +381,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 175,
+      "count": 176,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -415,6 +415,7 @@
         "crosswaves-ftil56-polished-porcelain-1st-grade-600x600mm",
         "deco-grey-wood-look-floor-tile-200x900mm",
         "denim-azul-gloss-porcelain-tile-600x1200mm",
+        "dolomiti-alpine-crema-dark-matt-600x600mm",
         "dolomiti-alpine-crema-floor-tile-600x600mm",
         "dolomiti-alpine-gris-floor-tile-600x600mm",
         "dolomiti-autumn-matt-600x600mm",
@@ -536,6 +537,7 @@
         "sahara-stone-ceramic-330x330mm",
         "sahara-taupe-ceramic-330x330mm",
         "san-marino-45441-antislip-floor-tile-450mmx450mm",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
@@ -554,7 +556,6 @@
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "volga-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "walk-45914-antislip-floor-tile-450mmx450mm-2",
         "yega-glossy-glazed-porcelain-800x1600mm"
@@ -562,7 +563,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 147,
+      "count": 149,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -591,6 +592,7 @@
         "cubic-drift-matt-wall-tile-300x600mm",
         "dakota-beige-glossy-300x600mm",
         "denim-azul-gloss-porcelain-tile-600x1200mm",
+        "dolomiti-alpine-crema-dark-matt-600x600mm",
         "dolomiti-alpine-crema-floor-tile-600x600mm",
         "dolomiti-alpine-gris-floor-tile-600x600mm",
         "dolomiti-autumn-matt-600x600mm",
@@ -653,6 +655,7 @@
         "mint-bianco-glazed-polished-porcelain-floor-tiles-600x1200-mm",
         "montana-blanco-me-wall-tiles-300x600mm-2",
         "montana-decor-wall-tile-300x600mm",
+        "morse-grey-decor-wall-tile-300x600mm",
         "mozzero-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "mozzero-grey-high-gloss-gloss-glazed-polished-porcelain-600x1200mm",
         "nero-stone-full-body-porcelain-matt-600x600mm",
@@ -674,6 +677,7 @@
         "rosata-polished-porcelain-600x600",
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "slide-azure-dark-decor-wall-tile-300x600mm",
@@ -708,14 +712,13 @@
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "urban-strip-sugar-glaze-wall-tile-300x600mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "volga-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "yega-glossy-glazed-porcelain-800x1600mm"
       ]
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 191,
+      "count": 193,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -757,6 +760,7 @@
         "dakota-beige-glossy-300x600mm",
         "deco-grey-wood-look-floor-tile-200x900mm",
         "denim-azul-gloss-porcelain-tile-600x1200mm",
+        "dolomiti-alpine-crema-dark-matt-600x600mm",
         "dolomiti-alpine-crema-floor-tile-600x600mm",
         "dolomiti-alpine-gris-floor-tile-600x600mm",
         "dolomiti-autumn-matt-600x600mm",
@@ -839,6 +843,7 @@
         "morocco-grigio-matt-600x600mm",
         "morocco-gris-matt-600x600mm",
         "morocco-verde-matt-600x600mm",
+        "morse-grey-decor-wall-tile-300x600mm",
         "mozzero-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "mozzero-grey-high-gloss-gloss-glazed-polished-porcelain-600x1200mm",
         "mystic-mint-polished-glazed-porcelian-600x1200",
@@ -869,6 +874,7 @@
         "rosata-polished-porcelain-600x600",
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "slide-azure-dark-decor-wall-tile-300x600mm",
@@ -905,14 +911,13 @@
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "urban-strip-sugar-glaze-wall-tile-300x600mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "volga-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "yega-glossy-glazed-porcelain-800x1600mm"
       ]
     },
     "all-outdoor-tiles": {
       "title": "All Outdoor Tiles",
-      "count": 58,
+      "count": 59,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -951,6 +956,7 @@
         "karoo-sand-rustic-floor-a-grade-400x400mm",
         "lunar-drift-sugar-glaze-wall-tile-300x600mm",
         "meadow-antislip-floor-tile-450x450",
+        "morse-grey-decor-wall-tile-300x600mm",
         "oscar-grey-1238-d-wall-tile-glossy-300x600mm",
         "river-antislip-floor-tile-450x450",
         "sahara-beige-ceramic-330x330mm",
@@ -1053,6 +1059,7 @@
         "rock-glazed-polished-porcelain-800x1600",
         "rock-1003-polished-porcelain-tile-800x1600mm",
         "rocky-dune-glazed-polished-porcelain-600x1200-601",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "spider-onyx-dark-high-gloss-glazed-polished-porcelain-1200x2400mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
@@ -1069,7 +1076,6 @@
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "versilia-smoke-high-gloss-glazed-polished-porcelain-600x1800mm",
         "versilia-steel-high-gloss-glazed-polished-porcelain-600x1800mm",
         "vienna-white-glazed-polished-porcelain-glossy-1200x2400mm",
@@ -1153,6 +1159,7 @@
         "rock-glazed-polished-porcelain-800x1600",
         "rock-1003-polished-porcelain-tile-800x1600mm",
         "rocky-dune-glazed-polished-porcelain-600x1200-601",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
         "statuario-alaska-glazed-polished-porcelain-800x1600mm",
@@ -1168,7 +1175,6 @@
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "volga-blue-high-gloss-glazed-polished-porcelain-600x1200mm"
       ]
     },
@@ -1210,7 +1216,7 @@
     },
     "cladding-look-tiles": {
       "title": "Cladding Look Tiles",
-      "count": 22,
+      "count": 23,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -1228,6 +1234,7 @@
         "glacier-white-wall-tile-300x600mm",
         "gunmetal-decor-wall-tile-300x600mm",
         "lunar-drift-sugar-glaze-wall-tile-300x600mm",
+        "morse-grey-decor-wall-tile-300x600mm",
         "slide-azure-dark-decor-wall-tile-300x600mm",
         "slide-grey-dark-decor-wall-tile-300x600mm",
         "slide-grey-light-decor-wall-tile-300x600mm",
@@ -1388,7 +1395,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 326,
+      "count": 327,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -1466,10 +1473,10 @@
         "morocco-grigio-matt-600x600mm",
         "morocco-gris-matt-600x600mm",
         "morocco-verde-matt-600x600mm",
+        "morse-grey-decor-wall-tile-300x600mm",
         "nodic-pine-918-woodlook-floor-tile-200x600mm",
         "opal-choco-woodlook-floor-tile-200x900mm-2",
         "oscar-grey-1238-d-wall-tile-glossy-300x600mm",
-        "otis-silver-24170-decor-tile-300x600mm-2",
         "pebble-drift-full-body-porcelain-tile-600x600mm",
         "quro-beige-woodlook-floor-tile-200x900mm",
         "reo-bianco-24044-s-decor-wall-tile-300x600mm",
@@ -1579,6 +1586,7 @@
         "rosata-polished-porcelain-600x600",
         "rotal-polished-porcelain-glossy-600x600mm",
         "sahara-gris-glazed-polished-porcelain-600x600mm",
+        "sapphire-gold-gloss-porcelain-tile-600x1200mm",
         "sculptorea-dove-glazed-porcelain-matt-600x1200mm",
         "sisam-beige-ftil55-polished-porcelain-1st-grade-600x600mm",
         "spirit-bianco-matt-glazed-porcelain-600x1200",
@@ -1596,9 +1604,9 @@
         "tuscany-blue-matt-glazed-porcelain-600x1200mm",
         "tuscany-silver-glazed-polished-porcelain-glossy-600x1200mm",
         "veronda-grey-matt-porcelain-600x1200-601",
-        "versilia-grey-glossy-glazed-porcelain-600x1200",
         "volga-blue-high-gloss-glazed-polished-porcelain-600x1200mm",
         "yega-glossy-glazed-porcelain-800x1600mm",
+        "dolomiti-alpine-crema-dark-matt-600x600mm",
         "dolomiti-alpine-gris-floor-tile-600x600mm",
         "dolomiti-autumn-matt-600x600mm",
         "dolomiti-cement-60038-dark-matt-600x600mm",
@@ -22738,6 +22746,66 @@
       ]
     },
     {
+      "id": "morse-grey-decor-wall-tile-300x600mm",
+      "source_url": "https://pulsetiles.co.za/product/morse-grey-decor-wall-tile-300x600mm/",
+      "name": "Morse Grey Decor Wall Tile 300x600mm",
+      "code": "A18153",
+      "price": {
+        "current": 279.99,
+        "regular": 279.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Tile Size: 300mm x 600mm. Quantity Per Box: 5 Tiles Per Box. Square Meters Per Box: 0.90 m2. Sold: m2.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/11/A18153.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "14.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "30 × 60 × 5 cm"
+        },
+        {
+          "name": "Tile Size",
+          "value": "300mm x 600mm"
+        },
+        {
+          "name": "Quantity Per Box",
+          "value": "5 Tiles Per Box"
+        },
+        {
+          "name": "Square Meters Per Box",
+          "value": "0.90 m2"
+        },
+        {
+          "name": "Tile Length",
+          "value": "300 mm"
+        },
+        {
+          "name": "Tile Width",
+          "value": "600 mm"
+        },
+        {
+          "name": "Tile Thickness",
+          "value": "9 mm"
+        },
+        {
+          "name": "Sold",
+          "value": "m2"
+        }
+      ],
+      "categories": [
+        "all-indoor-tiles",
+        "all-outdoor-tiles",
+        "all-wall-tiles",
+        "ceramic-tiles",
+        "cladding-look-tiles"
+      ]
+    },
+    {
       "id": "mosaico-grey-24171-s-decor-wall-tile-300x600mm",
       "source_url": "https://pulsetiles.co.za/product/mosaico-grey-24171-s-decor-wall-tile-300x600mm/",
       "name": "Mosaico Grey Decor Wall Tile 300X600mm",
@@ -29093,6 +29161,67 @@
         "all-outdoor-tiles",
         "ceramic-tiles",
         "slip-resistant-tiles"
+      ]
+    },
+    {
+      "id": "sapphire-gold-gloss-porcelain-tile-600x1200mm",
+      "source_url": "https://pulsetiles.co.za/product/sapphire-gold-gloss-porcelain-tile-600x1200mm/",
+      "name": "Sapphire Gold Gloss Porcelain Tile 600x1200mm",
+      "code": "A18195",
+      "price": {
+        "current": 419.99,
+        "regular": 419.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Tile Size: 600mm x 1200mm. Quantity Per Box: 2 Tiles Per Box. Square Meters Per Box: 1.44 m2. Sold: m2.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/A18195.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "25.8 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "60 × 120 × 1.6 cm"
+        },
+        {
+          "name": "Tile Size",
+          "value": "600mm x 1200mm"
+        },
+        {
+          "name": "Quantity Per Box",
+          "value": "2 Tiles Per Box"
+        },
+        {
+          "name": "Square Meters Per Box",
+          "value": "1.44 m2"
+        },
+        {
+          "name": "Tile Length",
+          "value": "600 mm"
+        },
+        {
+          "name": "Tile Width",
+          "value": "1200 mm"
+        },
+        {
+          "name": "Tile Thickness",
+          "value": "8 mm"
+        },
+        {
+          "name": "Sold",
+          "value": "m2"
+        }
+      ],
+      "categories": [
+        "all-floor-tiles",
+        "all-indoor-tiles",
+        "all-wall-tiles",
+        "large-format-tiles",
+        "marble-look-tiles",
+        "porcelain-tiles"
       ]
     },
     {
