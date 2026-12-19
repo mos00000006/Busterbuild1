@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:27:54.413311+00:00",
+  "generated_at": "2026-12-19T09:04:46.944128+00:00",
   "updater_version": "2026-10-06-v1-pulse-kitchens",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -12,12 +12,11 @@
     "kitchen-sinks": {
       "title": "Kitchen Sinks",
       "group": "sinks",
-      "count": 6,
+      "count": 5,
       "product_ids": [
         "alco-sink-stainless-steel-sit-on-single-bowl-900x450",
         "alco-stainless-steel-sink-mixer-combo",
         "double-bowl-drop-in-stainless-steel-sink-1200x480",
-        "drop-in-single-bowl-stainless-steel-sink-900x450",
         "stainless-steel-sink-combo",
         "sit-on-single-bowl-stainless-steel-sink-900x450"
       ]
@@ -102,12 +101,11 @@
   "groups": {
     "sinks": {
       "title": "Kitchen Sinks",
-      "count": 6,
+      "count": 5,
       "product_ids": [
         "alco-sink-stainless-steel-sit-on-single-bowl-900x450",
         "alco-stainless-steel-sink-mixer-combo",
         "double-bowl-drop-in-stainless-steel-sink-1200x480",
-        "drop-in-single-bowl-stainless-steel-sink-900x450",
         "stainless-steel-sink-combo",
         "sit-on-single-bowl-stainless-steel-sink-900x450"
       ]
@@ -1578,37 +1576,6 @@
         {
           "name": "Dimensions",
           "value": "120 × 50 × 17 cm"
-        }
-      ],
-      "categories": [
-        "kitchen-sinks"
-      ],
-      "kitchen_groups": [
-        "sinks"
-      ]
-    },
-    {
-      "id": "drop-in-single-bowl-stainless-steel-sink-900x450",
-      "source_url": "https://pulsetiles.co.za/product/drop-in-single-bowl-stainless-steel-sink-900x450/",
-      "name": "Drop In Single Bowl Stainless Steel Sink 900X450mm",
-      "code": "B03669",
-      "price": {
-        "current": 1049.99,
-        "regular": 1049.99,
-        "sale": null,
-        "from": false,
-        "currency": "ZAR"
-      },
-      "description": "Dimensions: 91 × 46 × 19 cm.",
-      "image": "https://pulsetiles.co.za/wp-content/uploads/2025/10/B03669.webp",
-      "attributes": [
-        {
-          "name": "Weight",
-          "value": "2.8 kg"
-        },
-        {
-          "name": "Dimensions",
-          "value": "91 × 46 × 19 cm"
         }
       ],
       "categories": [
