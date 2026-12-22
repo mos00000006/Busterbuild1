@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:02:22.374302+00:00",
+  "generated_at": "2026-12-22T09:02:06.842288+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -118,7 +118,7 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 105,
+      "count": 104,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -135,7 +135,6 @@
         "cairns-polished-tile-600x600mm",
         "citi-gris-glazed-polished-porcelain-glossy-600x1200mm",
         "city-magia-glazed-polished-porcelain-600x600",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
         "crosswaves-ftil56-polished-porcelain-1st-grade-600x600mm",
@@ -381,7 +380,7 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 176,
+      "count": 175,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -409,7 +408,6 @@
         "city-magia-glazed-polished-porcelain-600x600",
         "clara-light-beige-matt-woodlook-tile-200x1200",
         "clara-light-beige-wall-floor-tile-200x1200mm",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
         "crosswaves-ftil56-polished-porcelain-1st-grade-600x600mm",
@@ -563,7 +561,7 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 149,
+      "count": 148,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -584,7 +582,6 @@
         "cairns-polished-tile-600x600mm",
         "citi-gris-glazed-polished-porcelain-glossy-600x1200mm",
         "city-magia-glazed-polished-porcelain-600x600",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "colorado-graffito-elevation-tile-300x600mm",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
@@ -718,7 +715,7 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 193,
+      "count": 192,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -751,7 +748,6 @@
         "city-magia-glazed-polished-porcelain-600x600",
         "clara-light-beige-matt-woodlook-tile-200x1200",
         "clara-light-beige-wall-floor-tile-200x1200mm",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "colorado-graffito-elevation-tile-300x600mm",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
@@ -982,7 +978,7 @@
     },
     "large-format-tiles": {
       "title": "Large Format Tiles",
-      "count": 97,
+      "count": 96,
       "product_ids": [
         "1001-glazed-polished-porcelain-glossy-600x1800mm",
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
@@ -1005,7 +1001,6 @@
         "cc-vtc-pj-7387-polished-porcelain-glossy-1200x3200mm",
         "ciena-prada-glazed-porcelain-1200x1800mm",
         "citi-gris-glazed-polished-porcelain-glossy-600x1200mm",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
         "denim-azul-gloss-porcelain-tile-600x1200mm",
@@ -1106,7 +1101,7 @@
     },
     "marble-look-tiles": {
       "title": "Marble Look Tiles",
-      "count": 68,
+      "count": 67,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
@@ -1119,7 +1114,6 @@
         "avery-black-glazed-polished-porcelain-600x1200",
         "bixbite-beige-glazed-polished-porcelain-800x1600mm",
         "citi-gris-glazed-polished-porcelain-glossy-600x1200mm",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
         "denim-azul-gloss-porcelain-tile-600x1200mm",
@@ -1245,13 +1239,12 @@
     },
     "tile-adhesives": {
       "title": "Tile Adhesives",
-      "count": 11,
+      "count": 10,
       "product_ids": [
         "alco-ceramic-24hr-tile-adhesive-20kg",
         "alco-flex-adhesive-5kg",
         "alco-porcelain-12hr-tile-adhesive-20kg",
         "alco-porcelain-18hr-tile-adhesive-20kg",
-        "alco-porcelain-24hr-adhesive-20kg",
         "powergripp-ceramic-adhesive-24hr-20kg",
         "powergripp-contractors-adhesive-20kg",
         "powergripp-plaster-sealer-2kg",
@@ -1262,10 +1255,9 @@
     },
     "tile-grout": {
       "title": "Tile Grout",
-      "count": 6,
+      "count": 5,
       "product_ids": [
         "alco-dove-grey-grout-5kg",
-        "alco-light-grey-grout-5kg",
         "alco-light-grey-tile-grout-9-5kg",
         "alco-white-grout-5kg",
         "powergripp-light-grey-grout-5kg",
@@ -1274,9 +1266,8 @@
     },
     "bonds-key-coats": {
       "title": "Tile Bonds & Key Coats",
-      "count": 11,
+      "count": 10,
       "product_ids": [
-        "alco-bond-1lt",
         "alco-bond-25lt",
         "alco-bond-5lt",
         "alco-key-1lt",
@@ -1342,10 +1333,9 @@
     },
     "tile-cleaners": {
       "title": "Tile Cleaners",
-      "count": 10,
+      "count": 9,
       "product_ids": [
         "powergripp-mould-remover-500ml",
-        "powergripp-all-purpose-cleaner-1l",
         "powergripp-bathroom-cleaner-1l",
         "powergripp-tile-cleaner-5l",
         "powergripp-ezy-clean-1l",
@@ -1396,7 +1386,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 327,
+      "count": 326,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -1517,7 +1507,6 @@
         "cairns-polished-tile-600x600mm",
         "citi-gris-glazed-polished-porcelain-glossy-600x1200mm",
         "city-magia-glazed-polished-porcelain-600x600",
-        "classic-jakarta-white-matt-glazed-porcelain-600x1200mm",
         "classic-jakarta-white-matt-glazed-porcelain-tile-600x1200",
         "cresto-white-matt-glazed-porcelain-600x1200mm",
         "crosswaves-ftil56-polished-porcelain-1st-grade-600x600mm",
@@ -1750,9 +1739,8 @@
     },
     "tile-bonds-key-coats": {
       "title": "Tile Bonds & Key Coats",
-      "count": 11,
+      "count": 10,
       "product_ids": [
-        "alco-bond-1lt",
         "alco-bond-25lt",
         "alco-bond-5lt",
         "alco-key-1lt",
