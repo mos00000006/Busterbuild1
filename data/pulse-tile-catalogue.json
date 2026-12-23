@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:02:06.842288+00:00",
+  "generated_at": "2026-12-23T08:54:04.942398+00:00",
   "updater_version": "2026-10-01-v4-fast-batched",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -118,14 +118,13 @@
     },
     "porcelain-tiles": {
       "title": "Porcelain Tiles",
-      "count": 104,
+      "count": 103,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
         "active-onyx-ice-glazed-polished-porcelain-matt-600x1200mm",
         "adrina-gold-glazed-polished-porcelain-600x1200",
         "albaratros-glazed-polished-porcelain-800x1600",
-        "alcora-blanco-glazed-porcelain-600x600mm",
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
         "apple-white-glossy-glazed-porcelain-600x1200",
@@ -380,14 +379,13 @@
     },
     "all-floor-tiles": {
       "title": "All Floor Tiles",
-      "count": 175,
+      "count": 174,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
         "active-onyx-ice-glazed-polished-porcelain-matt-600x1200mm",
         "adrina-gold-glazed-polished-porcelain-600x1200",
         "albaratros-glazed-polished-porcelain-800x1600",
-        "alcora-blanco-glazed-porcelain-600x600mm",
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
         "apple-white-glossy-glazed-porcelain-600x1200",
@@ -561,13 +559,12 @@
     },
     "all-wall-tiles": {
       "title": "All Wall Tiles",
-      "count": 148,
+      "count": 147,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
         "active-onyx-ice-glazed-polished-porcelain-matt-600x1200mm",
         "adrina-gold-glazed-polished-porcelain-600x1200",
-        "alcora-blanco-glazed-porcelain-600x600mm",
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
         "allure-mint-decor-wall-tile-300x600mm",
@@ -715,14 +712,13 @@
     },
     "all-indoor-tiles": {
       "title": "All Indoor Tiles",
-      "count": 192,
+      "count": 191,
       "product_ids": [
         "aaron-white-high-gloss-glazed-polished-porcelain-600x1200mm",
         "abstract-river-glazed-polished-porcelain-600x1200",
         "active-onyx-ice-glazed-polished-porcelain-matt-600x1200mm",
         "adrina-gold-glazed-polished-porcelain-600x1200",
         "albaratros-glazed-polished-porcelain-800x1600",
-        "alcora-blanco-glazed-porcelain-600x600mm",
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
         "allure-mint-decor-wall-tile-300x600mm",
@@ -1386,7 +1382,7 @@
     },
     "all": {
       "title": "All Tiles",
-      "count": 326,
+      "count": 325,
       "product_ids": [
         "allure-almond-decor-wall-tile-300x600mm",
         "allure-grey-decor-wall-tile-300x600mm",
@@ -1497,7 +1493,6 @@
         "active-onyx-ice-glazed-polished-porcelain-matt-600x1200mm",
         "adrina-gold-glazed-polished-porcelain-600x1200",
         "albaratros-glazed-polished-porcelain-800x1600",
-        "alcora-blanco-glazed-porcelain-600x600mm",
         "amalfi-white-glazed-polished-porcelain-800x1600mm",
         "anti-sky-glazed-polished-porcelain-glossy-600x1200mm",
         "apple-white-glossy-glazed-porcelain-600x1200",
