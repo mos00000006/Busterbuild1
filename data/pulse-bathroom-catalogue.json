@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:50:57.618118+00:00",
+  "generated_at": "2026-12-28T10:30:20.684522+00:00",
   "updater_version": "2026-10-06-v1-pulse-bathrooms",
   "source_mode": "html-static-cache",
   "source_site": "Pulse Tiles",
@@ -441,7 +441,7 @@
     "mirrors": {
       "title": "Mirrors",
       "group": "furniture",
-      "count": 23,
+      "count": 26,
       "product_ids": [
         "aquavit-round-bracket-extendable-cosmetic-mirror",
         "aquavit-square-bracket-extendable-cosmetic-mirror",
@@ -452,11 +452,14 @@
         "jupiter-frame-mirror-gold-600x600mm",
         "lapana-mirror-800x600mm",
         "lara-mirror-800x600mm",
+        "led-mirror-hexagonal-gold-frame-600mm",
         "liro-mirror-800x600mm",
         "luna-mirror-800x600mm",
         "mecury-frame-mirror-black-400x400mm",
         "miami-mirror-600x450mm",
         "mirror-270x370mm",
+        "mirror-oval-gold-frame-400mm",
+        "mirror-oval-grey-frame-400mm-401",
         "neptune-frame-mirror-gold-500x400mm",
         "nina-wall-mirror-600x450mm",
         "nova-mirror-600x600mm",
@@ -499,7 +502,7 @@
     "bathroom-accessories": {
       "title": "Bathroom Accessories",
       "group": "furniture",
-      "count": 159,
+      "count": 160,
       "product_ids": [
         "6-pc-bathroom-set-beige-and-chrome",
         "6-pc-bathroom-set-square-black-and-bamboo",
@@ -655,6 +658,7 @@
         "shower-curtain-patterned-dark-green-1800x1800mm",
         "shower-curtain-patterned-grey-1800x1800mm",
         "shower-curtain-patterned-light-green-1800x1800mm-1801",
+        "shower-curtain-patterned-white-1800x1800mm",
         "shower-curtain-plain-black-1800x1800mm",
         "shower-curtain-rail-800x800x800mm",
         "shower-curtain-rail-extendable-1100-2000mm",
@@ -824,7 +828,7 @@
     "shower-taps-outlets": {
       "title": "Shower Taps Outlets",
       "group": "taps",
-      "count": 47,
+      "count": 45,
       "product_ids": [
         "alco-round-shower-outlet-braket-black",
         "alco-round-shower-outlet-braket-chrome",
@@ -870,8 +874,6 @@
         "aquavit-shower-mixer-with-diverter-chrome",
         "aquavit-trinity-concealed-shower-mixer-40mm-chrome-brass",
         "aquavit-trinity-concealed-shower-mixer-with-diverter-40mm-chrome",
-        "cobra-nile-shower-mixer-concealed",
-        "cobra-seine-bath-shower-mixer-concealed-chrome",
         "jazz-shower-mixer-chrome"
       ]
     },
@@ -951,32 +953,6 @@
         "shd-sink-mixer-gun-grey-2",
         "shd-sink-mixer-gun-grey-3",
         "shd-sink-mixer-gun-grey-4"
-      ]
-    },
-    "bath-accessories": {
-      "title": "Bath Accessories",
-      "group": "baths",
-      "count": 19,
-      "product_ids": [
-        "6-pc-bathroom-set-beige-and-chrome",
-        "6-pc-bathroom-set-square-black-and-bamboo",
-        "alco-shower-caddy-black",
-        "backscrubber-with-handle",
-        "bathroom-mat-340x610mm",
-        "bathroom-mat-680x380mm-681",
-        "bathroom-mat-rubber-beige-with-suction",
-        "bathroom-mat-rubber-black-with-suction",
-        "bathroom-mat-rubber-blue-with-suction",
-        "bathroom-mat-rubber-dark-green-with-suction",
-        "bathroom-mat-rubber-grey-with-suction",
-        "bathroom-mat-rubber-light-green-with-suction",
-        "bathroom-mat-rubber-white-with-suction",
-        "corner-shower-caddy",
-        "shower-curtain-hook-black",
-        "shower-curtain-hook-clear",
-        "shower-curtain-hook-white",
-        "shower-curtain-patterned-light-green-1800x1800mm-1801",
-        "shower-curtain-rail-extendable-1100-2000mm"
       ]
     }
   },
@@ -1299,7 +1275,7 @@
     },
     "taps": {
       "title": "Taps",
-      "count": 164,
+      "count": 162,
       "product_ids": [
         "tivona-tabby-basin-and-mixer-combo",
         "basin-and-mirror-combo",
@@ -1398,8 +1374,6 @@
         "aquavit-shower-mixer-with-diverter-chrome",
         "aquavit-trinity-concealed-shower-mixer-40mm-chrome-brass",
         "aquavit-trinity-concealed-shower-mixer-with-diverter-40mm-chrome",
-        "cobra-nile-shower-mixer-concealed",
-        "cobra-seine-bath-shower-mixer-concealed-chrome",
         "jazz-shower-mixer-chrome",
         "aquavit-freestanding-bath-mixer-round-black",
         "aquavit-freestanding-bath-mixer-round-brushed-gold",
@@ -1469,7 +1443,7 @@
     },
     "baths": {
       "title": "Baths",
-      "count": 36,
+      "count": 17,
       "product_ids": [
         "amara-black-free-standing-bath-1700x730x580",
         "aquavit-ella-freestanding-bath-grey-1700x800x580mm",
@@ -1487,31 +1461,12 @@
         "victorian-freestanding-bath-1700mm",
         "bathtub-with-handles-1500mm",
         "bathtub-with-handles-1700x700x390",
-        "spa-bath-2-seater-corner-white-odette",
-        "6-pc-bathroom-set-beige-and-chrome",
-        "6-pc-bathroom-set-square-black-and-bamboo",
-        "alco-shower-caddy-black",
-        "backscrubber-with-handle",
-        "bathroom-mat-340x610mm",
-        "bathroom-mat-680x380mm-681",
-        "bathroom-mat-rubber-beige-with-suction",
-        "bathroom-mat-rubber-black-with-suction",
-        "bathroom-mat-rubber-blue-with-suction",
-        "bathroom-mat-rubber-dark-green-with-suction",
-        "bathroom-mat-rubber-grey-with-suction",
-        "bathroom-mat-rubber-light-green-with-suction",
-        "bathroom-mat-rubber-white-with-suction",
-        "corner-shower-caddy",
-        "shower-curtain-hook-black",
-        "shower-curtain-hook-clear",
-        "shower-curtain-hook-white",
-        "shower-curtain-patterned-light-green-1800x1800mm-1801",
-        "shower-curtain-rail-extendable-1100-2000mm"
+        "spa-bath-2-seater-corner-white-odette"
       ]
     },
     "furniture": {
       "title": "Bathroom Furniture",
-      "count": 212,
+      "count": 216,
       "product_ids": [
         "basin-and-mirror-combo-2",
         "led-mirror-and-accessory-set-combo",
@@ -1531,11 +1486,14 @@
         "jupiter-frame-mirror-gold-600x600mm",
         "lapana-mirror-800x600mm",
         "lara-mirror-800x600mm",
+        "led-mirror-hexagonal-gold-frame-600mm",
         "liro-mirror-800x600mm",
         "luna-mirror-800x600mm",
         "mecury-frame-mirror-black-400x400mm",
         "miami-mirror-600x450mm",
         "mirror-270x370mm",
+        "mirror-oval-gold-frame-400mm",
+        "mirror-oval-grey-frame-400mm-401",
         "neptune-frame-mirror-gold-500x400mm",
         "nina-wall-mirror-600x450mm",
         "nova-mirror-600x600mm",
@@ -1720,6 +1678,7 @@
         "shower-curtain-patterned-dark-green-1800x1800mm",
         "shower-curtain-patterned-grey-1800x1800mm",
         "shower-curtain-patterned-light-green-1800x1800mm-1801",
+        "shower-curtain-patterned-white-1800x1800mm",
         "shower-curtain-plain-black-1800x1800mm",
         "shower-curtain-rail-800x800x800mm",
         "shower-curtain-rail-extendable-1100-2000mm",
@@ -4241,9 +4200,9 @@
       "name": "Alco Rio 6 Piece Set Black",
       "code": "B04140",
       "price": {
-        "current": 949.99,
+        "current": 999.99,
         "regular": 999.99,
-        "sale": 949.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4365,9 +4324,9 @@
       "name": "Alco Rio Robe Hook Black",
       "code": "B04144",
       "price": {
-        "current": 116.99,
+        "current": 129.99,
         "regular": 129.99,
-        "sale": 116.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4396,9 +4355,9 @@
       "name": "Alco Rio Robe Hook Chrome",
       "code": "B04143",
       "price": {
-        "current": 89.99,
+        "current": 99.99,
         "regular": 99.99,
-        "sale": 89.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4427,9 +4386,9 @@
       "name": "Alco Rio Single Towel Bar Black",
       "code": "B04142",
       "price": {
-        "current": 404.99,
+        "current": 449.99,
         "regular": 449.99,
-        "sale": 404.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4458,9 +4417,9 @@
       "name": "Alco Rio Single Towel Bar Chrome",
       "code": "B04141",
       "price": {
-        "current": 359.99,
+        "current": 399.99,
         "regular": 399.99,
-        "sale": 359.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4613,9 +4572,9 @@
       "name": "Alco Rio Tumbler Holder Black",
       "code": "B04146",
       "price": {
-        "current": 251.99,
+        "current": 279.99,
         "regular": 279.99,
-        "sale": 251.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4644,9 +4603,9 @@
       "name": "Alco Rio Tumbler Holder Chrome",
       "code": "B04145",
       "price": {
-        "current": 224.99,
+        "current": 249.99,
         "regular": 249.99,
-        "sale": 224.99,
+        "sale": null,
         "from": false,
         "currency": "ZAR"
       },
@@ -4954,37 +4913,6 @@
       ],
       "bathroom_groups": [
         "toilets"
-      ]
-    },
-    {
-      "id": "alco-shower-caddy-black",
-      "source_url": "https://pulsetiles.co.za/product/alco-shower-caddy-black/",
-      "name": "Alco Shower Caddy Black",
-      "code": "B04428",
-      "price": {
-        "current": 149.99,
-        "regular": 149.99,
-        "sale": null,
-        "from": false,
-        "currency": "ZAR"
-      },
-      "description": "Dimensions: 23 × 23 × 17 cm.",
-      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/06/B04428.webp",
-      "attributes": [
-        {
-          "name": "Weight",
-          "value": "1 kg"
-        },
-        {
-          "name": "Dimensions",
-          "value": "23 × 23 × 17 cm"
-        }
-      ],
-      "categories": [
-        "bath-accessories"
-      ],
-      "bathroom_groups": [
-        "baths"
       ]
     },
     {
@@ -14391,37 +14319,6 @@
       ]
     },
     {
-      "id": "bathroom-mat-680x380mm-681",
-      "source_url": "https://pulsetiles.co.za/product/bathroom-mat-680x380mm-681/",
-      "name": "Bathroom Mat 680x380mm",
-      "code": "I00916",
-      "price": {
-        "current": 69.99,
-        "regular": 69.99,
-        "sale": null,
-        "from": false,
-        "currency": "ZAR"
-      },
-      "description": "Dimensions: 14.5 × 1 × 25 cm.",
-      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00916-1.webp",
-      "attributes": [
-        {
-          "name": "Weight",
-          "value": "0.4 kg"
-        },
-        {
-          "name": "Dimensions",
-          "value": "14.5 × 1 × 25 cm"
-        }
-      ],
-      "categories": [
-        "bath-accessories"
-      ],
-      "bathroom_groups": [
-        "baths"
-      ]
-    },
-    {
       "id": "bathroom-mat-rubber-beige-with-suction",
       "source_url": "https://pulsetiles.co.za/product/bathroom-mat-rubber-beige-with-suction/",
       "name": "Bathroom Mat Rubber Beige With Suction",
@@ -15483,68 +15380,6 @@
       ],
       "bathroom_groups": [
         "toilets"
-      ]
-    },
-    {
-      "id": "cobra-nile-shower-mixer-concealed",
-      "source_url": "https://pulsetiles.co.za/product/cobra-nile-shower-mixer-concealed/",
-      "name": "Cobra Nile Shower Mixer Concealed",
-      "code": "B03522",
-      "price": {
-        "current": 1399.99,
-        "regular": 1399.99,
-        "sale": null,
-        "from": false,
-        "currency": "ZAR"
-      },
-      "description": "Dimensions: 16 × 17 × 8 cm.",
-      "image": "https://pulsetiles.co.za/wp-content/uploads/2025/10/B03522.webp",
-      "attributes": [
-        {
-          "name": "Weight",
-          "value": "0.8 kg"
-        },
-        {
-          "name": "Dimensions",
-          "value": "16 × 17 × 8 cm"
-        }
-      ],
-      "categories": [
-        "shower-taps-outlets"
-      ],
-      "bathroom_groups": [
-        "taps"
-      ]
-    },
-    {
-      "id": "cobra-seine-bath-shower-mixer-concealed-chrome",
-      "source_url": "https://pulsetiles.co.za/product/cobra-seine-bath-shower-mixer-concealed-chrome/",
-      "name": "Cobra Seine Bath/Shower Mixer Concealed Chrome",
-      "code": "B03444",
-      "price": {
-        "current": 1899.99,
-        "regular": 1899.99,
-        "sale": null,
-        "from": false,
-        "currency": "ZAR"
-      },
-      "description": "Dimensions: 16 × 18 × 8 cm.",
-      "image": "https://pulsetiles.co.za/wp-content/uploads/2025/10/B03444.webp",
-      "attributes": [
-        {
-          "name": "Weight",
-          "value": "0.8 kg"
-        },
-        {
-          "name": "Dimensions",
-          "value": "16 × 18 × 8 cm"
-        }
-      ],
-      "categories": [
-        "shower-taps-outlets"
-      ],
-      "bathroom_groups": [
-        "taps"
       ]
     },
     {
@@ -17844,6 +17679,37 @@
       ]
     },
     {
+      "id": "led-mirror-hexagonal-gold-frame-600mm",
+      "source_url": "https://pulsetiles.co.za/product/led-mirror-hexagonal-gold-frame-600mm/",
+      "name": "LED Mirror Hexagonal Gold Frame 600mm",
+      "code": "B04723",
+      "price": {
+        "current": 1199.99,
+        "regular": 1199.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 28 × 1 × 25 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04723.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "3.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "28 × 1 × 25 cm"
+        }
+      ],
+      "categories": [
+        "mirrors"
+      ],
+      "bathroom_groups": [
+        "furniture"
+      ]
+    },
+    {
       "id": "libra-showerdoor-pivot-and-clear-glass-panel-white-frame-900x900mm",
       "source_url": "https://pulsetiles.co.za/product/libra-showerdoor-pivot-and-clear-glass-panel-white-frame-900x900mm/",
       "name": "Libra Showerdoor Pivot And Clear Glass Panel White Frame 900X900mm",
@@ -18454,6 +18320,68 @@
       ],
       "categories": [
         "mirror-cabinets"
+      ],
+      "bathroom_groups": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "mirror-oval-gold-frame-400mm",
+      "source_url": "https://pulsetiles.co.za/product/mirror-oval-gold-frame-400mm/",
+      "name": "Mirror Oval Gold Frame 400mm",
+      "code": "B04726",
+      "price": {
+        "current": 369.99,
+        "regular": 369.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 11 × 1 × 13 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04726.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "0.4 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "11 × 1 × 13 cm"
+        }
+      ],
+      "categories": [
+        "mirrors"
+      ],
+      "bathroom_groups": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "mirror-oval-grey-frame-400mm-401",
+      "source_url": "https://pulsetiles.co.za/product/mirror-oval-grey-frame-400mm-401/",
+      "name": "Mirror Oval Grey Frame 400mm",
+      "code": "B04725",
+      "price": {
+        "current": 369.99,
+        "regular": 369.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 11 × 1 × 13 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04725.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "0.4 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "11 × 1 × 13 cm"
+        }
+      ],
+      "categories": [
+        "mirrors"
       ],
       "bathroom_groups": [
         "furniture"
@@ -20733,8 +20661,8 @@
       "name": "Shower Channel With Drainage Chrome 500mm",
       "code": "B03374",
       "price": {
-        "current": 2099.99,
-        "regular": 2099.99,
+        "current": 2299.99,
+        "regular": 2299.99,
         "sale": null,
         "from": false,
         "currency": "ZAR"
@@ -21131,6 +21059,37 @@
       ],
       "bathroom_groups": [
         "baths",
+        "furniture"
+      ]
+    },
+    {
+      "id": "shower-curtain-patterned-white-1800x1800mm",
+      "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-white-1800x1800mm/",
+      "name": "Shower Curtain Patterned White 1800x1800mm",
+      "code": "I00869",
+      "price": {
+        "current": 74.99,
+        "regular": 74.99,
+        "sale": null,
+        "from": false,
+        "currency": "ZAR"
+      },
+      "description": "Dimensions: 9 × 1 × 12 cm.",
+      "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00869.webp",
+      "attributes": [
+        {
+          "name": "Weight",
+          "value": "0.2 kg"
+        },
+        {
+          "name": "Dimensions",
+          "value": "9 × 1 × 12 cm"
+        }
+      ],
+      "categories": [
+        "bathroom-accessories"
+      ],
+      "bathroom_groups": [
         "furniture"
       ]
     },

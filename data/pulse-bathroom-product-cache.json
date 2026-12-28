@@ -20059,5 +20059,113 @@
     ],
     "categories": [],
     "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/mirror-oval-grey-frame-400mm-401/": {
+    "id": "mirror-oval-grey-frame-400mm-401",
+    "source_url": "https://pulsetiles.co.za/product/mirror-oval-grey-frame-400mm-401/",
+    "name": "Mirror Oval Grey Frame 400mm",
+    "code": "B04725",
+    "price": {
+      "current": 369.99,
+      "regular": 369.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 11 × 1 × 13 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04725.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "11 × 1 × 13 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/mirror-oval-gold-frame-400mm/": {
+    "id": "mirror-oval-gold-frame-400mm",
+    "source_url": "https://pulsetiles.co.za/product/mirror-oval-gold-frame-400mm/",
+    "name": "Mirror Oval Gold Frame 400mm",
+    "code": "B04726",
+    "price": {
+      "current": 369.99,
+      "regular": 369.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 11 × 1 × 13 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04726.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.4 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "11 × 1 × 13 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/led-mirror-hexagonal-gold-frame-600mm/": {
+    "id": "led-mirror-hexagonal-gold-frame-600mm",
+    "source_url": "https://pulsetiles.co.za/product/led-mirror-hexagonal-gold-frame-600mm/",
+    "name": "LED Mirror Hexagonal Gold Frame 600mm",
+    "code": "B04723",
+    "price": {
+      "current": 1199.99,
+      "regular": 1199.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 28 × 1 × 25 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/B04723.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "3.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "28 × 1 × 25 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
+  },
+  "https://pulsetiles.co.za/product/shower-curtain-patterned-white-1800x1800mm/": {
+    "id": "shower-curtain-patterned-white-1800x1800mm",
+    "source_url": "https://pulsetiles.co.za/product/shower-curtain-patterned-white-1800x1800mm/",
+    "name": "Shower Curtain Patterned White 1800x1800mm",
+    "code": "I00869",
+    "price": {
+      "current": 74.99,
+      "regular": 74.99,
+      "sale": null,
+      "from": false,
+      "currency": "ZAR"
+    },
+    "description": "Dimensions: 9 × 1 × 12 cm.",
+    "image": "https://pulsetiles.co.za/wp-content/uploads/2026/12/I00869.webp",
+    "attributes": [
+      {
+        "name": "Weight",
+        "value": "0.2 kg"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9 × 1 × 12 cm"
+      }
+    ],
+    "categories": [],
+    "bathroom_groups": []
   }
 }
